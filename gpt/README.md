@@ -4,7 +4,7 @@ Decoder-only Transformer language model: **next-token prediction**, then a simpl
 
 This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT quality.
 
-**Full walkthrough with step-by-step diagrams:** [`EXPLAIN.md`](EXPLAIN.md) · မြန်မာ: [`EXPLAIN.mm.md`](EXPLAIN.mm.md)
+**Full walkthrough with step-by-step diagrams:** [`explain/EXPLAIN.md`](explain/EXPLAIN.md) · မြန်မာ: [`explain/EXPLAIN.mm.md`](explain/EXPLAIN.mm.md)
 
 ## Layout
 
@@ -13,7 +13,7 @@ This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT qua
 | [`src/`](src/) | Code (`gpt_model`, `train`, `chat`, …) |
 | [`sample-dataset/`](sample-dataset/) | Chat corpus + `generate_chat.py` |
 | [`output/`](output/) | Saved checkpoint |
-| [`assets/`](assets/) | Diagrams + `_gen_svgs.py` |
+| [`explain/`](explain/) | Walkthrough docs + diagrams |
 
 ## Difference from the paper Transformer
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="280" fill="#fafafa"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#0f2744">Copy Task (this demo)</text>
+  <text x="80" y="90" font-size="14" font-weight="700" fill="#0f2744">src</text>
+  <rect x="120" y="65" width="620" height="44" rx="8" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="430" y="93" text-anchor="middle" font-size="16" fill="#0f2744">fast big bird song want</text>
+  <text x="80" y="160" font-size="14" font-weight="700" fill="#0f2744">tgt</text>
+  <rect x="120" y="135" width="620" height="44" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="430" y="163" text-anchor="middle" font-size="16" fill="#0f2744">fast big bird song want</text>
+  <text x="450" y="220" text-anchor="middle" font-size="14" fill="#345">Goal: decoder output matches src (5 content words + BOS)</text>
+  <text x="450" y="250" text-anchor="middle" font-size="13" fill="#666">Not ChatGPT — just proves encoder–decoder attention wiring works</text>
+</svg>

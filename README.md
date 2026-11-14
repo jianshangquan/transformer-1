@@ -70,13 +70,14 @@ make chat MSG="hello"   # one-shot
 make chat-i             # interactive
 ```
 
-See [`gpt/README.md`](gpt/README.md) and [`gpt/EXPLAIN.md`](gpt/EXPLAIN.md).
+See [`gpt/README.md`](gpt/README.md) and [`gpt/explain/EXPLAIN.md`](gpt/explain/EXPLAIN.md).
 
 ## Layout
 
 | Path | Description |
 |------|-------------|
 | [`transformer/`](transformer/) | Paper encoder–decoder demo — see [`transformer/README.md`](transformer/README.md) |
+| [`transformer/explain/`](transformer/explain/) | Paper Transformer walkthrough (EN / မြန်မာ) |
 | [`transformer/src/model/`](transformer/src/model/) | Architecture blocks |
 | [`transformer/src/training/`](transformer/src/training/) | Copy-task train/predict |
 | [`transformer/sample-dataset/`](transformer/sample-dataset/) | Copy TSV pairs |

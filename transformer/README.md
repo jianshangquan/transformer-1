@@ -2,12 +2,15 @@
 
 Vaswani et al. encoder–decoder + copy-task demo.
 
+**Full walkthrough:** [`explain/EXPLAIN.md`](explain/EXPLAIN.md) · မြန်မာ: [`explain/EXPLAIN.mm.md`](explain/EXPLAIN.mm.md)
+
 | Path | Role |
 |------|------|
 | [`src/model/`](src/model/) | Architecture (attention, encoder, decoder, …) |
 | [`src/training/`](src/training/) | Copy-task train / predict |
 | [`sample-dataset/`](sample-dataset/) | `train.tsv` / `test.tsv` |
 | [`output/`](output/) | Saved copy-task checkpoint |
+| [`explain/`](explain/) | Step-by-step docs + diagrams |
 
 From the **repo root**:
 

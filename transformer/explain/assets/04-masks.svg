@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="360" fill="#fafafa"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f2744">Two Masks in the Paper Transformer</text>
+  <rect x="40" y="60" width="400" height="240" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="240" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">src_mask (padding)</text>
+  <text x="240" y="130" text-anchor="middle" font-size="13" fill="#345">True = real token</text>
+  <text x="240" y="155" text-anchor="middle" font-size="13" fill="#345">False = &lt;pad&gt;</text>
+  <text x="240" y="195" text-anchor="middle" font-size="13" fill="#0f2744">Used in encoder self-attn</text>
+  <text x="240" y="220" text-anchor="middle" font-size="13" fill="#0f2744">and decoder cross-attn</text>
+  <text x="240" y="260" text-anchor="middle" font-size="12" fill="#666">make_src_mask()</text>
+  <rect x="460" y="60" width="400" height="240" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="660" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">tgt_mask (pad + causal)</text>
+  <text x="660" y="130" text-anchor="middle" font-size="13" fill="#345">Cannot look at future tgt</text>
+  <text x="660" y="155" text-anchor="middle" font-size="13" fill="#345">and ignore pad</text>
+  <text x="660" y="195" text-anchor="middle" font-size="13" fill="#0f2744">Used in decoder</text>
+  <text x="660" y="220" text-anchor="middle" font-size="13" fill="#0f2744">masked self-attention</text>
+  <text x="660" y="260" text-anchor="middle" font-size="12" fill="#666">make_tgt_mask()</text>
+  <text x="450" y="335" text-anchor="middle" font-size="13" fill="#345">False positions → attention scores set to -inf before softmax</text>
+</svg>
