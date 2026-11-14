@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="560" viewBox="0 0 520 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="520" height="560" fill="#fafafa"/>
+  <text x="260" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#0f2744">Causal Mask (subsequent_mask)</text>
+  <text x="260" y="60" text-anchor="middle" font-size="13" fill="#345">Position i may attend only to j ≤ i (no peeking at the future)</text>
+  <text x="260" y="100" text-anchor="middle" font-size="12" fill="#0f2744">Key position j →</text>
+  <text x="140" y="125" text-anchor="middle" font-size="12" fill="#0f2744">0</text>
+<text x="200" y="125" text-anchor="middle" font-size="12" fill="#0f2744">1</text>
+<text x="260" y="125" text-anchor="middle" font-size="12" fill="#0f2744">2</text>
+<text x="320" y="125" text-anchor="middle" font-size="12" fill="#0f2744">3</text>
+<text x="380" y="125" text-anchor="middle" font-size="12" fill="#0f2744">4</text>
+
+  <text x="40" y="280" text-anchor="middle" font-size="12" fill="#0f2744" transform="rotate(-90 40 280)">Query i ↓</text>
+  <text x="95" y="160" text-anchor="middle" font-size="12" fill="#0f2744">0</text>
+<rect x="110" y="135" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="135" y="165" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="170" y="135" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="195" y="165" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="230" y="135" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="255" y="165" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="290" y="135" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="315" y="165" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="350" y="135" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="375" y="165" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<text x="95" y="220" text-anchor="middle" font-size="12" fill="#0f2744">1</text>
+<rect x="110" y="195" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="135" y="225" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="170" y="195" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="195" y="225" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="230" y="195" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="255" y="225" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="290" y="195" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="315" y="225" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="350" y="195" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="375" y="225" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<text x="95" y="280" text-anchor="middle" font-size="12" fill="#0f2744">2</text>
+<rect x="110" y="255" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="135" y="285" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="170" y="255" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="195" y="285" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="230" y="255" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="255" y="285" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="290" y="255" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="315" y="285" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<rect x="350" y="255" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="375" y="285" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<text x="95" y="340" text-anchor="middle" font-size="12" fill="#0f2744">3</text>
+<rect x="110" y="315" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="135" y="345" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="170" y="315" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="195" y="345" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="230" y="315" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="255" y="345" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="290" y="315" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="315" y="345" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="350" y="315" width="50" height="50" rx="4" fill="#e5e5e5" stroke="#0f2744"/>
+<text x="375" y="345" text-anchor="middle" font-size="11" fill="#888">✗</text>
+<text x="95" y="400" text-anchor="middle" font-size="12" fill="#0f2744">4</text>
+<rect x="110" y="375" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="135" y="405" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="170" y="375" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="195" y="405" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="230" y="375" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="255" y="405" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="290" y="375" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="315" y="405" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+<rect x="350" y="375" width="50" height="50" rx="4" fill="#7eb8a2" stroke="#0f2744"/>
+<text x="375" y="405" text-anchor="middle" font-size="11" fill="#0f2744">✓</text>
+
+  <rect x="110" y="460" width="20" height="20" fill="#7eb8a2" stroke="#0f2744"/><text x="140" y="475" font-size="13" fill="#0f2744">Allow (True)</text>
+  <rect x="280" y="460" width="20" height="20" fill="#e5e5e5" stroke="#0f2744"/><text x="310" y="475" font-size="13" fill="#0f2744">Block future (False → -inf)</text>
+  <text x="260" y="520" text-anchor="middle" font-size="13" fill="#345">This is what makes GPT left-to-right / autoregressive</text>
+  <text x="260" y="545" text-anchor="middle" font-size="12" fill="#666">torch.tril(ones) in model/masks.py</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="980" height="360" fill="#fafafa"/>
+  <text x="490" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f2744">Training = Predict the Next Word</text>
+  <text x="40" y="70" font-size="14" fill="#345">Example line: user : hello bot : hi there</text>
+  <text x="40" y="88" font-size="13" font-weight="700" fill="#0f2744">tokens</text>
+  <rect x="70" y="95" width="90" height="40" rx="8" fill="#e8eef5" stroke="#0f2744"/>
+<text x="115" y="120" text-anchor="middle" font-size="13" fill="#0f2744">&lt;bos&gt;</text>
+<rect x="170" y="95" width="90" height="40" rx="8" fill="#d9e8f5" stroke="#0f2744"/>
+<text x="215" y="120" text-anchor="middle" font-size="13" fill="#0f2744">user</text>
+<rect x="270" y="95" width="90" height="40" rx="8" fill="#d9e8f5" stroke="#0f2744"/>
+<text x="315" y="120" text-anchor="middle" font-size="13" fill="#0f2744">:</text>
+<rect x="370" y="95" width="90" height="40" rx="8" fill="#d9e8f5" stroke="#0f2744"/>
+<text x="415" y="120" text-anchor="middle" font-size="13" fill="#0f2744">hello</text>
+<rect x="470" y="95" width="90" height="40" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+<text x="515" y="120" text-anchor="middle" font-size="13" fill="#0f2744">bot</text>
+<rect x="570" y="95" width="90" height="40" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+<text x="615" y="120" text-anchor="middle" font-size="13" fill="#0f2744">:</text>
+<rect x="670" y="95" width="90" height="40" rx="8" fill="#fde7c7" stroke="#0f2744"/>
+<text x="715" y="120" text-anchor="middle" font-size="13" fill="#0f2744">hi</text>
+<rect x="770" y="95" width="90" height="40" rx="8" fill="#fde7c7" stroke="#0f2744"/>
+<text x="815" y="120" text-anchor="middle" font-size="13" fill="#0f2744">there</text>
+<rect x="870" y="95" width="90" height="40" rx="8" fill="#e8eef5" stroke="#0f2744"/>
+<text x="915" y="120" text-anchor="middle" font-size="13" fill="#0f2744">&lt;eos&gt;</text>
+
+  <text x="40" y="180" font-size="13" font-weight="700" fill="#0f2744">input x  (prefix)</text>
+  <rect x="70" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="115" y="218" text-anchor="middle" font-size="12" fill="#0f2744">&lt;bos&gt;</text>
+<rect x="170" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="215" y="218" text-anchor="middle" font-size="12" fill="#0f2744">user</text>
+<rect x="270" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="315" y="218" text-anchor="middle" font-size="12" fill="#0f2744">:</text>
+<rect x="370" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="415" y="218" text-anchor="middle" font-size="12" fill="#0f2744">hello</text>
+<rect x="470" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="515" y="218" text-anchor="middle" font-size="12" fill="#0f2744">bot</text>
+<rect x="570" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="615" y="218" text-anchor="middle" font-size="12" fill="#0f2744">:</text>
+<rect x="670" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="715" y="218" text-anchor="middle" font-size="12" fill="#0f2744">hi</text>
+<rect x="770" y="195" width="90" height="36" rx="6" fill="#fff" stroke="#2a5f8f"/>
+<text x="815" y="218" text-anchor="middle" font-size="12" fill="#0f2744">there</text>
+
+  <text x="40" y="270" font-size="13" font-weight="700" fill="#0f2744">target y (next)</text>
+  <rect x="70" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="115" y="308" text-anchor="middle" font-size="12" fill="#0f2744">user</text>
+<rect x="170" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="215" y="308" text-anchor="middle" font-size="12" fill="#0f2744">:</text>
+<rect x="270" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="315" y="308" text-anchor="middle" font-size="12" fill="#0f2744">hello</text>
+<rect x="370" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="415" y="308" text-anchor="middle" font-size="12" fill="#0f2744">bot</text>
+<rect x="470" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="515" y="308" text-anchor="middle" font-size="12" fill="#0f2744">:</text>
+<rect x="570" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="615" y="308" text-anchor="middle" font-size="12" fill="#0f2744">hi</text>
+<rect x="670" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="715" y="308" text-anchor="middle" font-size="12" fill="#0f2744">there</text>
+<rect x="770" y="285" width="90" height="36" rx="6" fill="#fff" stroke="#b45309"/>
+<text x="815" y="308" text-anchor="middle" font-size="12" fill="#0f2744">&lt;eos&gt;</text>
+
+  <path d="M115 231 L115 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M215 231 L215 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M315 231 L315 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M415 231 L415 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M515 231 L515 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M615 231 L615 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M715 231 L715 285" stroke="#b45309" stroke-width="1.5"/>
+<path d="M815 231 L815 285" stroke="#b45309" stroke-width="1.5"/>
+
+  <text x="490" y="350" text-anchor="middle" font-size="13" fill="#345">At each position: given left context, predict the following token (cross-entropy loss)</text>
+</svg>

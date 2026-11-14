@@ -2,7 +2,7 @@
 
 From-scratch PyTorch implementation of the Transformer from [*Attention Is All You Need*](https://arxiv.org/abs/1706.03762), plus:
 
-1. **Paper demo** — encoder–decoder **copy** task  
+1. **Paper demo** — encoder–decoder **copy** task (under [`transformer/`](transformer/))  
 2. **Mini GPT** — decoder-only **chat** (ChatGPT-style architecture, toy scale)
 
 ## Setup
@@ -13,29 +13,27 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Train
+## Train (paper copy demo)
 
 ```bash
 make train
-# or: source .venv/bin/activate && python -m training
+# or: PYTHONPATH=transformer .venv/bin/python -m training
 ```
 
-Trains on `sample-dataset/train.tsv` and evaluates on `sample-dataset/test.tsv`. Expect test token accuracy near 100% after ~150 epochs on CPU (~1–2 min).
+Trains on `transformer/sample-dataset/train.tsv` and evaluates on `transformer/sample-dataset/test.tsv`. Expect test token accuracy near 100% after ~150 epochs on CPU (~1–2 min).
 
-Writes checkpoints to [`output/`](output/):
+Writes checkpoints to [`transformer/output/`](transformer/output/):
 
-- `output/model.pt` — weights
-- `output/vocab.json` — word → id map
-- `output/config.json` — architecture hyperparameters + test accuracy
+- `transformer/output/model.pt` — weights
+- `transformer/output/vocab.json` — word → id map
+- `transformer/output/config.json` — architecture hyperparameters + test accuracy
 
 ## Use after training
-
-Activate the venv, then copy-decode a sentence (use words from the training vocab; 5 content words works best):
 
 ```bash
 make predict
 make predict TEXT="cat dog blue to he"
-# or: source .venv/bin/activate && python -m training.predict "fast big bird song want"
+# or: PYTHONPATH=transformer .venv/bin/python -m training.predict "fast big bird song want"
 ```
 
 Example output:
@@ -45,7 +43,7 @@ src:  fast big bird song want
 pred: fast big bird song want
 ```
 
-Or in Python:
+Or in Python (from repo root, with `PYTHONPATH=transformer`):
 
 ```python
 from training.predict import predict
@@ -53,14 +51,13 @@ from training import load_checkpoint
 
 print(predict("cat dog blue to he"))
 
-model, vocab, config = load_checkpoint("output")
-# model is ready for encode / decode / generator
+model, vocab, config = load_checkpoint("transformer/output")
 ```
 
-Regenerate the sample data:
+Regenerate the copy sample data:
 
 ```bash
-python sample-dataset/generate.py
+python transformer/sample-dataset/generate.py
 ```
 
 ## Mini GPT chat (ChatGPT-style)
@@ -73,25 +70,29 @@ make chat MSG="hello"   # one-shot
 make chat-i             # interactive
 ```
 
-See [`gpt/README.md`](gpt/README.md).
+See [`gpt/README.md`](gpt/README.md) and [`gpt/EXPLAIN.md`](gpt/EXPLAIN.md).
 
 ## Layout
 
 | Path | Description |
 |------|-------------|
-| [`model/`](model/) | Paper Transformer blocks — see [`model/README.md`](model/README.md) |
-| [`training/`](training/) | Copy-task train/predict — see [`training/README.md`](training/README.md) |
-| [`gpt/`](gpt/) | Mini GPT train/chat — see [`gpt/README.md`](gpt/README.md) |
-| [`sample-dataset/`](sample-dataset/) | Copy TSV + chat corpus generators |
+| [`transformer/`](transformer/) | Paper encoder–decoder demo — see [`transformer/README.md`](transformer/README.md) |
+| [`transformer/model/`](transformer/model/) | Architecture blocks |
+| [`transformer/training/`](transformer/training/) | Copy-task train/predict |
+| [`transformer/sample-dataset/`](transformer/sample-dataset/) | Copy TSV pairs |
+| [`transformer/output/`](transformer/output/) | Copy-task checkpoint |
+| [`gpt/`](gpt/) | Mini GPT train/chat |
+| [`sample-dataset/`](sample-dataset/) | Chat corpus generator |
+| [`output/gpt/`](output/gpt/) | Mini GPT checkpoint |
 
 ## Paper mapping
 
 | Paper | This repo |
 |-------|-----------|
-| §3.2 Scaled / multi-head attention | `model/attention.py` |
-| §3.3 Position-wise FFN | `model/layers.py` |
-| §3.4 Embeddings (+ weight tying) | `model/embeddings.py`, `make_model` |
-| §3.5 Positional encoding | `model/embeddings.py` |
-| §5.3 Noam LR schedule | `training/loss.py` |
-| §5.4 Label smoothing | `training/loss.py` |
+| §3.2 Scaled / multi-head attention | `transformer/model/attention.py` |
+| §3.3 Position-wise FFN | `transformer/model/layers.py` |
+| §3.4 Embeddings (+ weight tying) | `transformer/model/embeddings.py`, `make_model` |
+| §3.5 Positional encoding | `transformer/model/embeddings.py` |
+| §5.3 Noam LR schedule | `transformer/training/loss.py` |
+| §5.4 Label smoothing | `transformer/training/loss.py` |
 | Table 3 base hyperparameters | `make_model(...)` defaults |

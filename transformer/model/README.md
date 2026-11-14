@@ -6,8 +6,11 @@ Tensors are **batch-first**: `(batch, seq, d_model)`.
 
 ## Quick start
 
+From the repo root with `PYTHONPATH=transformer` (or via `make train` / `make predict`):
+
 ```python
 from model import make_model, make_src_mask, make_tgt_mask
+
 
 model = make_model(src_vocab=1000, tgt_vocab=1000)  # base Table-3 defaults
 # or a small demo config:

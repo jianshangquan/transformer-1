@@ -24,5 +24,8 @@ from training import load_checkpoint, predict
 
 print(predict("cat dog blue to he"))
 
-model, vocab, config = load_checkpoint("output")
+model, vocab, config = load_checkpoint("transformer/output")
 ```
+
+Run from the **repo root** with `PYTHONPATH=transformer` (or use `make predict`).
+

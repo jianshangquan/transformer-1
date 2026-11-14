@@ -1,10 +1,12 @@
 PYTHON ?= .venv/bin/python
+export PYTHONPATH := transformer$(if $(PYTHONPATH),:$(PYTHONPATH),)
+
 TEXT   ?= fast big bird song want
 MSG    ?= hello
 
-.PHONY: train predict gpt-data gpt-train chat
+.PHONY: train predict gpt-data gpt-train chat chat-i
 
-# Paper Transformer (encoder–decoder copy demo)
+# Paper Transformer (encoder–decoder copy demo) — under transformer/
 train:
 	$(PYTHON) -m training
 

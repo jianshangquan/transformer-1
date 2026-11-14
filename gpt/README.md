@@ -4,6 +4,8 @@ Decoder-only Transformer language model: **next-token prediction**, then a simpl
 
 This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT quality.
 
+**Full walkthrough with step-by-step diagrams:** [`EXPLAIN.md`](EXPLAIN.md)
+
 ## Difference from the paper Transformer in `model/`
 
 | | `model/` (paper) | `gpt/` (this) |
