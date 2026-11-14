@@ -4,6 +4,8 @@ This document walks through **exactly** what this repo’s mini GPT does: data �
 
 It is ChatGPT-**style** (decoder-only next-token LM). It is **not** ChatGPT-scale.
 
+မြန်မာမူ: [`EXPLAIN.mm.md`](EXPLAIN.mm.md)
+
 ---
 
 ## 0. Big picture: what changed from the paper demo?
@@ -44,7 +46,7 @@ At train time we wrap each line as:
 <bos> user : hello bot : hi there <eos>
 ```
 
-Special IDs (from `gpt/src/gpt/config.py`):
+Special IDs (from `gpt/src/config.py`):
 
 | Token | Index | Role |
 |-------|------:|------|
@@ -53,7 +55,7 @@ Special IDs (from `gpt/src/gpt/config.py`):
 | `<eos>` | 2 | End of sequence |
 | `<unk>` | 3 | Unknown word |
 
-Everything else is a closed **word vocabulary** built from the chat file (`gpt/src/gpt/dataset.py` → `build_vocab`).
+Everything else is a closed **word vocabulary** built from the chat file (`gpt/src/dataset.py` → `build_vocab`).
 
 ---
 
@@ -77,7 +79,7 @@ That integer tensor is what the network actually consumes.
 
 Language modeling here is: **at every position, predict the next token**.
 
-`collate()` in `gpt/src/gpt/dataset.py` shifts the sequence:
+`collate()` in `gpt/src/dataset.py` shifts the sequence:
 
 - input `x` = tokens without the last
 - target `y` = tokens without the first
@@ -100,7 +102,7 @@ then roughly:
 | … | … | … |
 | last | `… hi there` | `<eos>` |
 
-Loss is **cross-entropy** between predicted distribution and the true next id (`gpt/src/gpt/train.py`), ignoring `<pad>`.
+Loss is **cross-entropy** between predicted distribution and the true next id (`gpt/src/train.py`), ignoring `<pad>`.
 
 After many epochs, the network learns patterns like:
 
@@ -112,7 +114,7 @@ That is all “chat” is, at train time.
 
 ## 4. Step: embeddings + positions
 
-In `GPT.forward` (`gpt/src/gpt/model.py`):
+In `GPT.forward` (`gpt/src/gpt_model.py`):
 
 1. **Token embedding** — each id → vector of size `d_model=128`
 2. **Positional encoding** — add sine/cosine position vectors so order matters
@@ -145,7 +147,7 @@ Position `i` may only use positions `0 … i`. That forces left-to-right predict
 
 ![Forward pass](assets/04-forward-pass.svg)
 
-Code path in `gpt/src/gpt/model.py`:
+Code path in `gpt/src/gpt_model.py`:
 
 ```text
 tokens
@@ -204,7 +206,7 @@ Intuition: heads can specialize (e.g. one tracks `user`/`bot` markers, another n
 
 ## 8. Step: training loop
 
-`python -m gpt` / `make gpt-train` runs `gpt/src/gpt/train.py`:
+`python -m train` / `make gpt-train` runs `gpt/src/train.py`:
 
 1. Load `chat-train.txt`, build vocab, pad sequences
 2. Create `GPT(...)` on CPU/CUDA
@@ -224,7 +226,7 @@ Nothing magical: gradient descent pushes next-token predictions toward the dialo
 
 ## 9. Step: chat / generation (how replies appear)
 
-At inference (`gpt/src/gpt/chat.py` + `GPT.generate`):
+At inference (`gpt/src/chat.py` + `GPT.generate`):
 
 ![Chat generation](assets/05-chat-generate.svg)
 
@@ -275,16 +277,16 @@ gpt/sample-dataset/generate_chat.py
 gpt/sample-dataset/chat-train.txt
         │
         ▼
-gpt/src/gpt/dataset.py     tokenize, BOS/EOS/pad, shift x/y
+gpt/src/dataset.py     tokenize, BOS/EOS/pad, shift x/y
         │
         ▼
-gpt/src/gpt/train.py       next-token CE loss, Noam LR
+gpt/src/train.py       next-token CE loss, Noam LR
         │
         ▼
 gpt/output/model.pt (+ vocab.json, config.json)
         │
         ▼
-gpt/src/gpt/chat.py        wrap user text → generate() → print reply
+gpt/src/chat.py        wrap user text → generate() → print reply
 ```
 
 Shared building blocks reused from the paper package:
@@ -296,7 +298,7 @@ Shared building blocks reused from the paper package:
 | Embeddings / PE | `transformer/src/model/embeddings.py` |
 | FFN + residual/LN | `transformer/src/model/layers.py` |
 
-Only the **wiring** in `gpt/src/gpt/model.py` is GPT-specific.
+Only the **wiring** in `gpt/src/gpt_model.py` is GPT-specific.
 
 ---
 

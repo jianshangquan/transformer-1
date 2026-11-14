@@ -1,4 +1,12 @@
-"""Interactive mini-GPT chat (decoder-only next-token generation)."""
+"""Interactive mini-GPT chat (decoder-only next-token generation).
+
+မြန်မာရှင်းလင်းချက်
+-----------------
+သင်ပြီးသား မော်ဒယ်ဖြင့် စကားပြောသည်။
+အသုံးပြုသူ စာသားကို လေ့ကျင့်ပုံစံအတိုင်း
+  "user : ... bot :"
+ဟု ထုပ်ပြီး မော်ဒယ်က bot ဘက်ကို ဆက်ရေးသည်။
+"""
 
 from __future__ import annotations
 
@@ -6,13 +14,14 @@ import argparse
 
 import torch
 
-from .checkpoint import load_checkpoint
-from .config import BOS_IDX, EOS_IDX, MAX_NEW_TOKENS, OUTPUT_DIR
-from .dataset import Vocab
+from checkpoint import load_checkpoint
+from config import BOS_IDX, EOS_IDX, MAX_NEW_TOKENS, OUTPUT_DIR
+from dataset import Vocab
 
 
 def encode_prompt(text: str, vocab: Vocab, device: torch.device) -> torch.Tensor:
-    # Format like training: "user : ... bot :"
+    """အသုံးပြုသူ စာသားကို လေ့ကျင့်ပုံစံ prompt id များအဖြစ် ပြောင်းသည်။"""
+    # လေ့ကျင့်ဒေတာနှင့် တူအောင်: "user : ... bot :"
     tokens = f"user : {text.strip()} bot :".split()
     ids = [BOS_IDX] + vocab.encode(tokens)
     return torch.tensor([ids], dtype=torch.long, device=device)
@@ -20,10 +29,12 @@ def encode_prompt(text: str, vocab: Vocab, device: torch.device) -> torch.Tensor
 
 @torch.no_grad()
 def reply(text: str, output_dir: str | None = None, max_new_tokens: int = MAX_NEW_TOKENS) -> str:
+    """စာတစ်ကြောင်းပေး → bot ၏ အဖြေ စာသား ပြန်ပေးသည်။"""
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model, vocab, _ = load_checkpoint(output_dir or OUTPUT_DIR, device=device)
     prompt = encode_prompt(text, vocab, device)
     out = model.generate(prompt, max_new_tokens=max_new_tokens, eos_idx=EOS_IDX)
+    # prompt အပြီးမှ ဖန်တီးထားသော token များသာ ယူ
     new_ids = out[0, prompt.size(1) :].tolist()
     words = vocab.decode(new_ids, skip_special=True)
     if "user" in words:
@@ -32,6 +43,7 @@ def reply(text: str, output_dir: str | None = None, max_new_tokens: int = MAX_NE
 
 
 def main() -> None:
+    """တစ်ကြိမ်တည်း မေးခွန်း သို့မဟုတ် interactive စကားပြော မုဒ်။"""
     parser = argparse.ArgumentParser(description="Chat with the mini GPT")
     parser.add_argument("--output-dir", default=str(OUTPUT_DIR))
     parser.add_argument(

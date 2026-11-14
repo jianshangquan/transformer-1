@@ -13,15 +13,15 @@ train:
 predict:
 	$(PYTHON) -m training.predict "$(TEXT)"
 
-# Mini GPT (decoder-only chat demo)
+# Mini GPT (decoder-only chat demo) — modules in gpt/src/
 gpt-data:
 	$(PYTHON) gpt/sample-dataset/generate_chat.py
 
 gpt-train: gpt-data
-	$(PYTHON) -m gpt
+	$(PYTHON) -m train
 
 chat:
-	$(PYTHON) -m gpt.chat "$(MSG)"
+	$(PYTHON) -m chat "$(MSG)"
 
 chat-i:
-	$(PYTHON) -m gpt.chat
+	$(PYTHON) -m chat

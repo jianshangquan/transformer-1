@@ -16,4 +16,4 @@ make train
 make predict TEXT="fast big bird song want"
 ```
 
-(`makefile` sets `PYTHONPATH=transformer/src:gpt/src` so `python -m training` / `python -m gpt` resolve.)
+(`makefile` sets `PYTHONPATH=gpt/src:transformer/src` so `python -m training` / `python -m train` / `python -m chat` resolve.)

@@ -4,20 +4,20 @@ Decoder-only Transformer language model: **next-token prediction**, then a simpl
 
 This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT quality.
 
-**Full walkthrough with step-by-step diagrams:** [`EXPLAIN.md`](EXPLAIN.md)
+**Full walkthrough with step-by-step diagrams:** [`EXPLAIN.md`](EXPLAIN.md) · မြန်မာ: [`EXPLAIN.mm.md`](EXPLAIN.mm.md)
 
 ## Layout
 
 | Path | Role |
 |------|------|
-| [`src/gpt/`](src/gpt/) | Python package (`model`, `train`, `chat`, …) |
-| [`sample-dataset/`](sample-dataset/) | Chat corpus |
+| [`src/`](src/) | Code (`gpt_model`, `train`, `chat`, …) |
+| [`sample-dataset/`](sample-dataset/) | Chat corpus + `generate_chat.py` |
 | [`output/`](output/) | Saved checkpoint |
-| [`assets/`](assets/) | Diagrams for EXPLAIN.md |
+| [`assets/`](assets/) | Diagrams + `_gen_svgs.py` |
 
 ## Difference from the paper Transformer
 
-| | `transformer/src/model/` (paper) | `gpt/src/gpt/` (this) |
+| | `transformer/src/model/` (paper) | `gpt/src/` (this) |
 |---|---|---|
 | Structure | Encoder + decoder | Decoder only |
 | Task in demo | Copy `src → tgt` | Next word / chat |
@@ -26,7 +26,8 @@ This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT qua
 ## Setup data
 
 ```bash
-python gpt/sample-dataset/generate_chat.py
+make gpt-data
+# or: python gpt/sample-dataset/generate_chat.py
 ```
 
 Writes `gpt/sample-dataset/chat-train.txt` (tiny scripted dialogues).
@@ -35,7 +36,7 @@ Writes `gpt/sample-dataset/chat-train.txt` (tiny scripted dialogues).
 
 ```bash
 make gpt-train
-# or: PYTHONPATH=gpt/src:transformer/src .venv/bin/python -m gpt
+# or: PYTHONPATH=gpt/src:transformer/src .venv/bin/python -m train
 ```
 
 Saves to `gpt/output/` (`model.pt`, `vocab.json`, `config.json`).

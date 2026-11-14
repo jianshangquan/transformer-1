@@ -1,4 +1,11 @@
-"""Train the mini GPT on gpt/sample-dataset/chat-train.txt."""
+"""Train the mini GPT on gpt/sample-dataset/chat-train.txt.
+
+မြန်မာရှင်းလင်းချက်
+-----------------
+chat-train.txt ကို သုံးပြီး နောက်စကားလုံး ခန့်မှန်းသင်ကြားသည်။
+loss = cross-entropy၊ optimizer = Adam၊ LR = Noam schedule။
+ပြီးရင် gpt/output/ ထဲ မော်ဒယ် သိမ်းသည်။
+"""
 
 from __future__ import annotations
 
@@ -6,8 +13,8 @@ import torch
 import torch.nn.functional as F
 from torch.optim.lr_scheduler import LambdaLR
 
-from .checkpoint import save_checkpoint
-from .config import (
+from checkpoint import save_checkpoint
+from config import (
     BATCH_SIZE,
     D_FF,
     D_MODEL,
@@ -22,11 +29,15 @@ from .config import (
     TRAIN_FILE,
     WARMUP,
 )
-from .dataset import collate, load_chat_dataset
-from .model import GPT
+from dataset import collate, load_chat_dataset
+from gpt_model import GPT
 
 
 def noam_lambda(d_model: int, warmup: int):
+    """Attention Is All You Need စာတမ်းမှ Noam learning-rate အချိန်ဇယား။
+
+    အစပိုင်း warmup အတွင်း LR တက်၊ ပြီးမှ ဖြည်းဖြည်း ကျသည်။
+    """
     factor = d_model ** -0.5
 
     def lr_lambda(step: int) -> float:
@@ -37,6 +48,7 @@ def noam_lambda(d_model: int, warmup: int):
 
 
 def train() -> None:
+    """လေ့ကျင့်မှု အဓိက လုပ်ငန်းစဉ်။"""
     if not TRAIN_FILE.exists():
         raise SystemExit(
             f"Missing {TRAIN_FILE}. Run: python gpt/sample-dataset/generate_chat.py"
@@ -58,6 +70,7 @@ def train() -> None:
     last_loss = 0.0
     model.train()
     for epoch in range(1, EPOCHS + 1):
+        # epoch တိုင်း ဒေတာ အစဉ် ကျပန်း ရောမွှေ
         order = torch.randperm(len(dataset)).tolist()
         total = 0.0
         n_batches = 0
@@ -67,14 +80,15 @@ def train() -> None:
 
             optimizer.zero_grad(set_to_none=True)
             logits = model(x)
+            # pad နေရာများကို loss တွက်ရာတွင် လျစ်လျူရှု
             loss = F.cross_entropy(
                 logits.reshape(-1, logits.size(-1)),
                 y.reshape(-1),
                 ignore_index=PAD_IDX,
             )
-            loss.backward()
-            optimizer.step()
-            scheduler.step()
+            loss.backward()  # gradient တွက်
+            optimizer.step()  # အလေးချိန် ပြင်
+            scheduler.step()  # LR ပြင်
 
             step += 1
             last_loss = loss.item()
@@ -90,4 +104,9 @@ def train() -> None:
 
     ckpt = save_checkpoint(OUTPUT_DIR, model, vocab, last_loss)
     print(f"Saved mini GPT to {OUTPUT_DIR}/ ({ckpt.name})")
-    print('Chat with: make chat   or   python -m gpt.chat')
+    print('Chat with: make chat   or   python -m chat')
+
+
+if __name__ == "__main__":
+    train()
+

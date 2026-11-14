@@ -82,7 +82,7 @@ See [`gpt/README.md`](gpt/README.md) and [`gpt/EXPLAIN.md`](gpt/EXPLAIN.md).
 | [`transformer/sample-dataset/`](transformer/sample-dataset/) | Copy TSV pairs |
 | [`transformer/output/`](transformer/output/) | Copy-task checkpoint |
 | [`gpt/`](gpt/) | Mini GPT package root |
-| [`gpt/src/gpt/`](gpt/src/gpt/) | Mini GPT Python code |
+| [`gpt/src/`](gpt/src/) | Mini GPT Python code |
 | [`gpt/sample-dataset/`](gpt/sample-dataset/) | Chat corpus generator |
 | [`gpt/output/`](gpt/output/) | Mini GPT checkpoint |
 
