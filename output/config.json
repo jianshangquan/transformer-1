@@ -1,0 +1,10 @@
+{
+  "vocab_size": 33,
+  "max_len": 6,
+  "N": 2,
+  "d_model": 128,
+  "d_ff": 512,
+  "h": 4,
+  "dropout": 0.1,
+  "test_accuracy": 1.0
+}

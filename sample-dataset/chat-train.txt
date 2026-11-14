@@ -1,0 +1,1480 @@
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like dogs bot : dogs are loyal friends
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : thanks bot : no problem
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : help me bot : sure tell me what you need
+user : how are you today bot : i am doing well
+user : how are you bot : i am fine thanks
+user : where are you bot : i live in this computer
+user : hello bot : hi there
+user : bye bot : goodbye see you later
+user : what is a cat bot : a cat is a small animal
+user : hi bot : hello how can i help
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you
+user : how are you today bot : i am doing well
+user : bye bot : goodbye see you later
+user : are you a robot bot : i am a tiny transformer model
+user : i like cats bot : cats are cute and soft
+user : thanks bot : no problem
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : i like dogs bot : dogs are loyal friends
+user : what is a cat bot : a cat is a small animal
+user : i like dogs bot : dogs are loyal friends
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : are you a robot bot : i am a tiny transformer model
+user : where are you bot : i live in this computer
+user : are you a robot bot : i am a tiny transformer model
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is a dog bot : a dog is a friendly animal
+user : how are you today bot : i am doing well
+user : good night bot : good night sleep well
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : goodbye bot : bye take care
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : what can you do bot : i can chat with simple words
+user : what time is it bot : i do not know the time
+user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what time is it bot : i do not know the time
+user : i like books bot : books are fun to read
+user : help me bot : sure tell me what you need
+user : what time is it bot : i do not know the time
+user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need
+user : are you a robot bot : i am a tiny transformer model
+user : what is a bird bot : a bird can fly in the sky
+user : i like dogs bot : dogs are loyal friends
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : what time is it bot : i do not know the time
+user : goodbye bot : bye take care
+user : goodbye bot : bye take care
+user : hello bot : hi there
+user : thanks bot : no problem
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you bot : i am fine thanks
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words
+user : thanks bot : no problem
+user : good night bot : good night sleep well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model
+user : thanks bot : no problem
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : thank you bot : you are welcome
+user : who are you bot : i am a small language model
+user : hey bot : hey what do you need
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : thank you bot : you are welcome
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good night bot : good night sleep well
+user : help me bot : sure tell me what you need
+user : hi bot : hello how can i help
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is your name bot : i am a mini gpt bot
+user : what is a cat bot : a cat is a small animal
+user : what is a bird bot : a bird can fly in the sky
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model
+user : help me bot : sure tell me what you need
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a bird bot : a bird can fly in the sky
+user : how are you today bot : i am doing well
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good night bot : good night sleep well
+user : bye bot : goodbye see you later
+user : what time is it bot : i do not know the time
+user : thanks bot : no problem
+user : how are you bot : i am fine thanks
+user : i like books bot : books are fun to read
+user : what is a cat bot : a cat is a small animal
+user : how are you today bot : i am doing well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like cats bot : cats are cute and soft
+user : how are you today bot : i am doing well
+user : where are you bot : i live in this computer
+user : who are you bot : i am a small language model
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good night bot : good night sleep well
+user : thanks bot : no problem
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : are you a robot bot : i am a tiny transformer model
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : what can you do bot : i can chat with simple words
+user : who are you bot : i am a small language model
+user : hey bot : hey what do you need
+user : where are you bot : i live in this computer
+user : goodbye bot : bye take care
+user : where are you bot : i live in this computer
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like dogs bot : dogs are loyal friends
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : i like books bot : books are fun to read
+user : are you a robot bot : i am a tiny transformer model
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : how are you today bot : i am doing well
+user : hi bot : hello how can i help
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : goodbye bot : bye take care
+user : what is your name bot : i am a mini gpt bot
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : where are you bot : i live in this computer
+user : help me bot : sure tell me what you need
+user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : good night bot : good night sleep well
+user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : thank you bot : you are welcome
+user : are you a robot bot : i am a tiny transformer model
+user : what can you do bot : i can chat with simple words
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : help me bot : sure tell me what you need
+user : what is a bird bot : a bird can fly in the sky
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a cat bot : a cat is a small animal
+user : good night bot : good night sleep well
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : how are you today bot : i am doing well
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like books bot : books are fun to read
+user : i like dogs bot : dogs are loyal friends
+user : where are you bot : i live in this computer
+user : who are you bot : i am a small language model
+user : good night bot : good night sleep well
+user : what is a dog bot : a dog is a friendly animal
+user : hi bot : hello how can i help
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like books bot : books are fun to read
+user : i like dogs bot : dogs are loyal friends
+user : what time is it bot : i do not know the time
+user : thanks bot : no problem
+user : what time is it bot : i do not know the time
+user : thanks bot : no problem
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need
+user : where are you bot : i live in this computer
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : hi bot : hello how can i help
+user : goodbye bot : bye take care
+user : help me bot : sure tell me what you need
+user : where are you bot : i live in this computer
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : bye bot : goodbye see you later
+user : i like dogs bot : dogs are loyal friends
+user : thank you bot : you are welcome
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words
+user : good night bot : good night sleep well
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : thanks bot : no problem
+user : what is a dog bot : a dog is a friendly animal
+user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words
+user : how are you today bot : i am doing well
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hello bot : hi there
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : help me bot : sure tell me what you need
+user : how are you today bot : i am doing well
+user : are you a robot bot : i am a tiny transformer model
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words
+user : help me bot : sure tell me what you need
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a bird bot : a bird can fly in the sky
+user : goodbye bot : bye take care
+user : hey bot : hey what do you need
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like dogs bot : dogs are loyal friends
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : are you a robot bot : i am a tiny transformer model
+user : hey bot : hey what do you need
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a bird bot : a bird can fly in the sky
+user : i like books bot : books are fun to read
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need
+user : where are you bot : i live in this computer
+user : i like dogs bot : dogs are loyal friends
+user : what can you do bot : i can chat with simple words
+user : what is a dog bot : a dog is a friendly animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : thanks bot : no problem
+user : are you a robot bot : i am a tiny transformer model
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there
+user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : where are you bot : i live in this computer
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : are you a robot bot : i am a tiny transformer model
+user : good morning bot : good morning how are you
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : who are you bot : i am a small language model
+user : where are you bot : i live in this computer
+user : what is your name bot : i am a mini gpt bot
+user : i like dogs bot : dogs are loyal friends
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good night bot : good night sleep well
+user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good night bot : good night sleep well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : how are you bot : i am fine thanks
+user : i like dogs bot : dogs are loyal friends
+user : goodbye bot : bye take care
+user : what is a bird bot : a bird can fly in the sky
+user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a cat bot : a cat is a small animal
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : hi bot : hello how can i help
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you
+user : thank you bot : you are welcome
+user : i like dogs bot : dogs are loyal friends
+user : hey bot : hey what do you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good night bot : good night sleep well
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : hey bot : hey what do you need
+user : how are you today bot : i am doing well
+user : what is a bird bot : a bird can fly in the sky
+user : how are you today bot : i am doing well
+user : what is a dog bot : a dog is a friendly animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : where are you bot : i live in this computer
+user : are you a robot bot : i am a tiny transformer model
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like dogs bot : dogs are loyal friends
+user : how are you today bot : i am doing well
+user : i like books bot : books are fun to read
+user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : where are you bot : i live in this computer
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you
+user : are you a robot bot : i am a tiny transformer model
+user : hi bot : hello how can i help
+user : who are you bot : i am a small language model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : thanks bot : no problem
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : bye bot : goodbye see you later
+user : what is a cat bot : a cat is a small animal
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you today bot : i am doing well
+user : what is your name bot : i am a mini gpt bot
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : hello bot : hi there
+user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : what is a bird bot : a bird can fly in the sky
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a bird bot : a bird can fly in the sky
+user : goodbye bot : bye take care
+user : what is a cat bot : a cat is a small animal
+user : thanks bot : no problem
+user : good morning bot : good morning how are you
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model
+user : good night bot : good night sleep well
+user : what can you do bot : i can chat with simple words
+user : thanks bot : no problem
+user : what is a cat bot : a cat is a small animal
+user : how are you today bot : i am doing well
+user : what is a bird bot : a bird can fly in the sky
+user : thank you bot : you are welcome
+user : how are you today bot : i am doing well
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a cat bot : a cat is a small animal
+user : bye bot : goodbye see you later
+user : hi bot : hello how can i help
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : how are you today bot : i am doing well
+user : i like dogs bot : dogs are loyal friends
+user : who are you bot : i am a small language model
+user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : are you a robot bot : i am a tiny transformer model
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : thanks bot : no problem
+user : hey bot : hey what do you need
+user : help me bot : sure tell me what you need
+user : i like dogs bot : dogs are loyal friends
+user : thanks bot : no problem
+user : goodbye bot : bye take care
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is a cat bot : a cat is a small animal
+user : how are you bot : i am fine thanks
+user : what is your name bot : i am a mini gpt bot
+user : what time is it bot : i do not know the time
+user : what is a dog bot : a dog is a friendly animal
+user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : hi bot : hello how can i help
+user : what can you do bot : i can chat with simple words
+user : where are you bot : i live in this computer
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : thanks bot : no problem
+user : hey bot : hey what do you need
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help
+user : what is a bird bot : a bird can fly in the sky
+user : good night bot : good night sleep well
+user : how are you today bot : i am doing well
+user : hi bot : hello how can i help
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you
+user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a cat bot : a cat is a small animal
+user : i like cats bot : cats are cute and soft
+user : good night bot : good night sleep well
+user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : where are you bot : i live in this computer
+user : i like books bot : books are fun to read
+user : who are you bot : i am a small language model
+user : thanks bot : no problem
+user : hey bot : hey what do you need
+user : are you a robot bot : i am a tiny transformer model
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what is your name bot : i am a mini gpt bot
+user : what time is it bot : i do not know the time
+user : how are you today bot : i am doing well
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model
+user : hey bot : hey what do you need
+user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : bye bot : goodbye see you later
+user : i like dogs bot : dogs are loyal friends
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : how are you today bot : i am doing well
+user : what can you do bot : i can chat with simple words
+user : how are you today bot : i am doing well
+user : thanks bot : no problem
+user : thank you bot : you are welcome
+user : good night bot : good night sleep well
+user : thank you bot : you are welcome
+user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what time is it bot : i do not know the time
+user : where are you bot : i live in this computer
+user : i like books bot : books are fun to read
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need
+user : hi bot : hello how can i help
+user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there
+user : bye bot : goodbye see you later
+user : help me bot : sure tell me what you need
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : help me bot : sure tell me what you need
+user : are you a robot bot : i am a tiny transformer model
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : help me bot : sure tell me what you need
+user : what time is it bot : i do not know the time
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : goodbye bot : bye take care
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is a dog bot : a dog is a friendly animal
+user : help me bot : sure tell me what you need
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a bird bot : a bird can fly in the sky
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : how are you today bot : i am doing well
+user : goodbye bot : bye take care
+user : are you a robot bot : i am a tiny transformer model
+user : thanks bot : no problem
+user : how are you today bot : i am doing well
+user : what is a dog bot : a dog is a friendly animal
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : thanks bot : no problem
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : thank you bot : you are welcome
+user : thanks bot : no problem
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like dogs bot : dogs are loyal friends
+user : i like cats bot : cats are cute and soft
+user : what time is it bot : i do not know the time
+user : goodbye bot : bye take care
+user : are you a robot bot : i am a tiny transformer model
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good night bot : good night sleep well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : how are you today bot : i am doing well
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : thanks bot : no problem
+user : bye bot : goodbye see you later
+user : good night bot : good night sleep well
+user : what is a bird bot : a bird can fly in the sky
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : who are you bot : i am a small language model
+user : what time is it bot : i do not know the time
+user : i like cats bot : cats are cute and soft
+user : help me bot : sure tell me what you need
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : thank you bot : you are welcome
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need
+user : where are you bot : i live in this computer
+user : hi bot : hello how can i help
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : help me bot : sure tell me what you need
+user : are you a robot bot : i am a tiny transformer model
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good night bot : good night sleep well
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : i like books bot : books are fun to read
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a bird bot : a bird can fly in the sky
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : hi bot : hello how can i help
+user : where are you bot : i live in this computer
+user : thank you bot : you are welcome
+user : where are you bot : i live in this computer
+user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : bye bot : goodbye see you later
+user : i like dogs bot : dogs are loyal friends
+user : i like dogs bot : dogs are loyal friends
+user : what is a bird bot : a bird can fly in the sky
+user : how are you today bot : i am doing well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there
+user : what can you do bot : i can chat with simple words
+user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you
+user : i like dogs bot : dogs are loyal friends
+user : what time is it bot : i do not know the time
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need
+user : hello bot : hi there
+user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : how are you today bot : i am doing well
+user : good morning bot : good morning how are you
+user : where are you bot : i live in this computer
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : what time is it bot : i do not know the time
+user : i like cats bot : cats are cute and soft
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : who are you bot : i am a small language model
+user : thanks bot : no problem
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words
+user : are you a robot bot : i am a tiny transformer model
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : what time is it bot : i do not know the time
+user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a dog bot : a dog is a friendly animal
+user : goodbye bot : bye take care
+user : are you a robot bot : i am a tiny transformer model
+user : how are you bot : i am fine thanks
+user : i like dogs bot : dogs are loyal friends
+user : good morning bot : good morning how are you
+user : hello bot : hi there
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : thanks bot : no problem
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : goodbye bot : bye take care
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : are you a robot bot : i am a tiny transformer model
+user : i like cats bot : cats are cute and soft
+user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good night bot : good night sleep well
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like cats bot : cats are cute and soft
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is a dog bot : a dog is a friendly animal
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a dog bot : a dog is a friendly animal
+user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : i like books bot : books are fun to read
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like cats bot : cats are cute and soft
+user : thanks bot : no problem
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : how are you today bot : i am doing well
+user : good morning bot : good morning how are you
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : help me bot : sure tell me what you need
+user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you
+user : i like dogs bot : dogs are loyal friends
+user : good morning bot : good morning how are you
+user : thanks bot : no problem
+user : who are you bot : i am a small language model
+user : goodbye bot : bye take care
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a dog bot : a dog is a friendly animal
+user : goodbye bot : bye take care
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a cat bot : a cat is a small animal
+user : hello bot : hi there
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : how are you today bot : i am doing well
+user : what is a cat bot : a cat is a small animal
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : bye bot : goodbye see you later
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is your name bot : i am a mini gpt bot
+user : are you a robot bot : i am a tiny transformer model
+user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : where are you bot : i live in this computer
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a dog bot : a dog is a friendly animal
+user : are you a robot bot : i am a tiny transformer model
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : bye bot : goodbye see you later
+user : how are you today bot : i am doing well
+user : good night bot : good night sleep well
+user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : are you a robot bot : i am a tiny transformer model
+user : what is a bird bot : a bird can fly in the sky
+user : i like cats bot : cats are cute and soft
+user : hello bot : hi there
+user : what time is it bot : i do not know the time
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : help me bot : sure tell me what you need
+user : i like books bot : books are fun to read
+user : what is a bird bot : a bird can fly in the sky
+user : i like books bot : books are fun to read
+user : thanks bot : no problem
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model
+user : good morning bot : good morning how are you
+user : what is a bird bot : a bird can fly in the sky
+user : what is a bird bot : a bird can fly in the sky
+user : thank you bot : you are welcome
+user : where are you bot : i live in this computer
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what time is it bot : i do not know the time
+user : hey bot : hey what do you need
+user : what is a bird bot : a bird can fly in the sky
+user : what time is it bot : i do not know the time
+user : what can you do bot : i can chat with simple words
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : goodbye bot : bye take care
+user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there
+user : what can you do bot : i can chat with simple words
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : what is a bird bot : a bird can fly in the sky
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need
+user : thank you bot : you are welcome
+user : what time is it bot : i do not know the time
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like dogs bot : dogs are loyal friends
+user : what time is it bot : i do not know the time
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like dogs bot : dogs are loyal friends
+user : good night bot : good night sleep well
+user : i like books bot : books are fun to read
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : how are you bot : i am fine thanks
+user : i like cats bot : cats are cute and soft
+user : hello bot : hi there
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : help me bot : sure tell me what you need
+user : what is a bird bot : a bird can fly in the sky
+user : goodbye bot : bye take care
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like dogs bot : dogs are loyal friends
+user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : how are you today bot : i am doing well
+user : what is your name bot : i am a mini gpt bot
+user : are you a robot bot : i am a tiny transformer model
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : bye bot : goodbye see you later
+user : bye bot : goodbye see you later
+user : what is a dog bot : a dog is a friendly animal
+user : i like dogs bot : dogs are loyal friends
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model
+user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : help me bot : sure tell me what you need
+user : i like books bot : books are fun to read
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there
+user : goodbye bot : bye take care
+user : what is a cat bot : a cat is a small animal
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : thanks bot : no problem
+user : what time is it bot : i do not know the time
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : goodbye bot : bye take care
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : who are you bot : i am a small language model
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is a bird bot : a bird can fly in the sky
+user : goodbye bot : bye take care
+user : hello bot : hi there
+user : thank you bot : you are welcome
+user : what is a dog bot : a dog is a friendly animal
+user : help me bot : sure tell me what you need
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what time is it bot : i do not know the time
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need
+user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : bye bot : goodbye see you later
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a dog bot : a dog is a friendly animal
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : bye bot : goodbye see you later
+user : how are you today bot : i am doing well
+user : thanks bot : no problem
+user : who are you bot : i am a small language model
+user : help me bot : sure tell me what you need
+user : i like cats bot : cats are cute and soft
+user : what is a dog bot : a dog is a friendly animal
+user : good night bot : good night sleep well
+user : where are you bot : i live in this computer
+user : thank you bot : you are welcome
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : hi bot : hello how can i help
+user : i like books bot : books are fun to read
+user : what is a cat bot : a cat is a small animal
+user : i like cats bot : cats are cute and soft
+user : hello bot : hi there
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model
+user : i like dogs bot : dogs are loyal friends
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need
+user : what can you do bot : i can chat with simple words
+user : good night bot : good night sleep well
+user : good morning bot : good morning how are you
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : are you a robot bot : i am a tiny transformer model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you
+user : bye bot : goodbye see you later
+user : i like books bot : books are fun to read
+user : hi bot : hello how can i help
+user : what is a cat bot : a cat is a small animal
+user : i like books bot : books are fun to read
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what time is it bot : i do not know the time
+user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what time is it bot : i do not know the time
+user : how are you today bot : i am doing well
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a bird bot : a bird can fly in the sky
+user : goodbye bot : bye take care
+user : what is your name bot : i am a mini gpt bot
+user : are you a robot bot : i am a tiny transformer model
+user : thank you bot : you are welcome
+user : who are you bot : i am a small language model
+user : thanks bot : no problem
+user : hello bot : hi there
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : are you a robot bot : i am a tiny transformer model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : are you a robot bot : i am a tiny transformer model
+user : thank you bot : you are welcome
+user : i like books bot : books are fun to read
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model
+user : how are you today bot : i am doing well
+user : what is a cat bot : a cat is a small animal
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : are you a robot bot : i am a tiny transformer model
+user : who are you bot : i am a small language model
+user : who are you bot : i am a small language model
+user : i like dogs bot : dogs are loyal friends
+user : help me bot : sure tell me what you need
+user : what is a cat bot : a cat is a small animal
+user : i like dogs bot : dogs are loyal friends
+user : who are you bot : i am a small language model
+user : who are you bot : i am a small language model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you
+user : good morning bot : good morning how are you
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a cat bot : a cat is a small animal
+user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good night bot : good night sleep well
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there
+user : good morning bot : good morning how are you
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : thank you bot : you are welcome
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words
+user : who are you bot : i am a small language model
+user : i like dogs bot : dogs are loyal friends
+user : i like cats bot : cats are cute and soft
+user : where are you bot : i live in this computer
+user : what is a bird bot : a bird can fly in the sky
+user : hello bot : hi there
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : help me bot : sure tell me what you need
+user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : where are you bot : i live in this computer
+user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what is a bird bot : a bird can fly in the sky
+user : what is a cat bot : a cat is a small animal
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what is a bird bot : a bird can fly in the sky
+user : what can you do bot : i can chat with simple words
+user : how are you today bot : i am doing well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there
+user : goodbye bot : bye take care
+user : i like cats bot : cats are cute and soft
+user : what is a bird bot : a bird can fly in the sky
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a bird bot : a bird can fly in the sky
+user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : are you a robot bot : i am a tiny transformer model
+user : i like books bot : books are fun to read
+user : what is a cat bot : a cat is a small animal
+user : hey bot : hey what do you need
+user : who are you bot : i am a small language model
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there
+user : hi bot : hello how can i help
+user : good night bot : good night sleep well
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : bye bot : goodbye see you later
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : i like cats bot : cats are cute and soft
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : goodbye bot : bye take care
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good night bot : good night sleep well
+user : where are you bot : i live in this computer
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model
+user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : where are you bot : i live in this computer
+user : bye bot : goodbye see you later
+user : what is a dog bot : a dog is a friendly animal
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words
+user : what time is it bot : i do not know the time
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : bye bot : goodbye see you later
+user : how are you today bot : i am doing well
+user : i like dogs bot : dogs are loyal friends
+user : i like dogs bot : dogs are loyal friends
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model
+user : bye bot : goodbye see you later
+user : what time is it bot : i do not know the time
+user : hello bot : hi there
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what time is it bot : i do not know the time
+user : bye bot : goodbye see you later
+user : hey bot : hey what do you need
+user : what is your name bot : i am a mini gpt bot
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is a dog bot : a dog is a friendly animal
+user : how are you today bot : i am doing well
+user : thank you bot : you are welcome
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what time is it bot : i do not know the time
+user : how are you today bot : i am doing well
+user : who are you bot : i am a small language model
+user : how are you bot : i am fine thanks
+user : good night bot : good night sleep well
+user : i like dogs bot : dogs are loyal friends
+user : what is a bird bot : a bird can fly in the sky
+user : hey bot : hey what do you need
+user : good morning bot : good morning how are you
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hi bot : hello how can i help
+user : what is a cat bot : a cat is a small animal
+user : are you a robot bot : i am a tiny transformer model
+user : what is a dog bot : a dog is a friendly animal
+user : what is a dog bot : a dog is a friendly animal
+user : what is your name bot : i am a mini gpt bot
+user : are you a robot bot : i am a tiny transformer model
+user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words
+user : thanks bot : no problem
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : thanks bot : no problem
+user : what is a cat bot : a cat is a small animal
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is a dog bot : a dog is a friendly animal
+user : where are you bot : i live in this computer
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hello bot : hi there
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model
+user : how are you bot : i am fine thanks
+user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : thanks bot : no problem
+user : goodbye bot : bye take care
+user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what is your name bot : i am a mini gpt bot
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is your name bot : i am a mini gpt bot
+user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there
+user : good night bot : good night sleep well
+user : what is a dog bot : a dog is a friendly animal
+user : thank you bot : you are welcome
+user : how are you today bot : i am doing well
+user : where are you bot : i live in this computer
+user : goodbye bot : bye take care
+user : hi bot : hello how can i help
+user : are you a robot bot : i am a tiny transformer model
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : what is a bird bot : a bird can fly in the sky
+user : how are you today bot : i am doing well
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hello bot : hi there
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : i like books bot : books are fun to read
+user : what can you do bot : i can chat with simple words
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there
+user : thanks bot : no problem
+user : what can you do bot : i can chat with simple words
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hello bot : hi there
+user : what can you do bot : i can chat with simple words
+user : hey bot : hey what do you need
+user : hey bot : hey what do you need
+user : good morning bot : good morning how are you
+user : what is a dog bot : a dog is a friendly animal
+user : hey bot : hey what do you need
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : good morning bot : good morning how are you
+user : what can you do bot : i can chat with simple words
+user : i like cats bot : cats are cute and soft
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : bye bot : goodbye see you later
+user : bye bot : goodbye see you later
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words
+user : hey bot : hey what do you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what time is it bot : i do not know the time
+user : thank you bot : you are welcome
+user : hey bot : hey what do you need
+user : good night bot : good night sleep well
+user : what time is it bot : i do not know the time
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like dogs bot : dogs are loyal friends
+user : where are you bot : i live in this computer
+user : hey bot : hey what do you need
+user : hello bot : hi there
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : bye bot : goodbye see you later
+user : i like books bot : books are fun to read
+user : thanks bot : no problem
+user : help me bot : sure tell me what you need
+user : how are you today bot : i am doing well
+user : thanks bot : no problem
+user : hello bot : hi there
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model
+user : what is your name bot : i am a mini gpt bot
+user : i like books bot : books are fun to read
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : help me bot : sure tell me what you need
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is a dog bot : a dog is a friendly animal
+user : what is a dog bot : a dog is a friendly animal
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : hello bot : hi there
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words
+user : what is a cat bot : a cat is a small animal
+user : good night bot : good night sleep well
+user : are you a robot bot : i am a tiny transformer model
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : what is a cat bot : a cat is a small animal
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : are you a robot bot : i am a tiny transformer model
+user : bye bot : goodbye see you later
+user : what is a dog bot : a dog is a friendly animal
+user : what can you do bot : i can chat with simple words
+user : good morning bot : good morning how are you
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : thanks bot : no problem
+user : where are you bot : i live in this computer
+user : thank you bot : you are welcome
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need
+user : what is a bird bot : a bird can fly in the sky
+user : what is a dog bot : a dog is a friendly animal
+user : thanks bot : no problem
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : i like cats bot : cats are cute and soft
+user : are you a robot bot : i am a tiny transformer model
+user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : what is your name bot : i am a mini gpt bot
+user : good night bot : good night sleep well
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : goodbye bot : bye take care
+user : hello bot : hi there
+user : good morning bot : good morning how are you
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : where are you bot : i live in this computer
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is a cat bot : a cat is a small animal
+user : i like books bot : books are fun to read
+user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what is a cat bot : a cat is a small animal
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : i like cats bot : cats are cute and soft
+user : where are you bot : i live in this computer
+user : i like dogs bot : dogs are loyal friends
+user : thank you bot : you are welcome
+user : good night bot : good night sleep well
+user : what is a dog bot : a dog is a friendly animal
+user : how are you bot : i am fine thanks
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : how are you bot : i am fine thanks
+user : i like dogs bot : dogs are loyal friends
+user : hello bot : hi there
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : are you a robot bot : i am a tiny transformer model
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : help me bot : sure tell me what you need
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : how are you bot : i am fine thanks
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : where are you bot : i live in this computer
+user : good morning bot : good morning how are you
+user : thanks bot : no problem
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : who are you bot : i am a small language model user : thank you bot : you are welcome
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : goodbye bot : bye take care
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hello bot : hi there user : how are you bot : i am fine thanks
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : who are you bot : i am a small language model
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what is a bird bot : a bird can fly in the sky
+user : what can you do bot : i can chat with simple words user : bye bot : goodbye see you later
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : thank you bot : you are welcome
+user : i like dogs bot : dogs are loyal friends
+user : help me bot : sure tell me what you need
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need
+user : hi bot : hello how can i help
+user : good morning bot : good morning how are you
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : hi bot : hello how can i help
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : what can you do bot : i can chat with simple words
+user : how are you bot : i am fine thanks
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : are you a robot bot : i am a tiny transformer model
+user : i like books bot : books are fun to read
+user : hey bot : hey what do you need user : tell me a joke bot : why did the bird sing because it liked the song
+user : bye bot : goodbye see you later
+user : i like cats bot : cats are cute and soft
+user : i like dogs bot : dogs are loyal friends
+user : who are you bot : i am a small language model
+user : good night bot : good night sleep well
+user : hi bot : hello how can i help
+user : hi bot : hello how can i help
+user : what is a cat bot : a cat is a small animal
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : i like dogs bot : dogs are loyal friends
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what time is it bot : i do not know the time
+user : i like cats bot : cats are cute and soft
+user : hi bot : hello how can i help user : what is your name bot : i am a mini gpt bot
+user : what time is it bot : i do not know the time
+user : what time is it bot : i do not know the time
+user : good morning bot : good morning how are you user : i like cats bot : cats are cute and soft
+user : thank you bot : you are welcome
+user : thank you bot : you are welcome
+user : good night bot : good night sleep well

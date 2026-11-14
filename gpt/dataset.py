@@ -1,0 +1,80 @@
+"""Word-level chat corpus for next-token LM training."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import torch
+
+from .config import BOS_IDX, EOS_IDX, PAD_IDX, UNK_IDX
+
+
+class Vocab:
+    def __init__(self, word_to_idx: dict[str, int]) -> None:
+        self.word_to_idx = word_to_idx
+        self.idx_to_word = {i: w for w, i in word_to_idx.items()}
+
+    def __len__(self) -> int:
+        return len(self.word_to_idx)
+
+    def encode(self, tokens: list[str]) -> list[int]:
+        return [self.word_to_idx.get(t, UNK_IDX) for t in tokens]
+
+    def decode(self, ids: list[int], skip_special: bool = True) -> list[str]:
+        special = {PAD_IDX, BOS_IDX, EOS_IDX} if skip_special else set()
+        return [self.idx_to_word[i] for i in ids if i not in special and i in self.idx_to_word]
+
+
+def build_vocab(lines: list[str]) -> Vocab:
+    words = sorted({w for line in lines for w in line.split()})
+    word_to_idx = {
+        "<pad>": PAD_IDX,
+        "<bos>": BOS_IDX,
+        "<eos>": EOS_IDX,
+        "<unk>": UNK_IDX,
+    }
+    for w in words:
+        if w not in word_to_idx:
+            word_to_idx[w] = len(word_to_idx)
+    return Vocab(word_to_idx)
+
+
+def load_lines(path: Path) -> list[str]:
+    return [ln.strip() for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+
+
+class ChatLMDataset:
+    """Each example: [BOS] + tokens + [EOS], truncated/padded to max_len."""
+
+    def __init__(self, lines: list[str], vocab: Vocab, max_len: int) -> None:
+        self.vocab = vocab
+        self.max_len = max_len
+        self.examples: list[list[int]] = []
+        for line in lines:
+            ids = [BOS_IDX] + vocab.encode(line.split()) + [EOS_IDX]
+            ids = ids[:max_len]
+            if len(ids) < 3:
+                continue
+            ids = ids + [PAD_IDX] * (max_len - len(ids))
+            self.examples.append(ids)
+
+    def __len__(self) -> int:
+        return len(self.examples)
+
+    def __getitem__(self, idx: int) -> list[int]:
+        return self.examples[idx]
+
+
+def load_chat_dataset(path: Path, max_len: int) -> tuple[ChatLMDataset, Vocab]:
+    lines = load_lines(path)
+    vocab = build_vocab(lines)
+    return ChatLMDataset(lines, vocab, max_len), vocab
+
+
+def collate(batch: list[list[int]], device: torch.device) -> tuple[torch.Tensor, torch.Tensor]:
+    """Return input tokens and next-token labels (shifted)."""
+    data = torch.tensor(batch, dtype=torch.long, device=device)
+    # Predict token t from prefix < t
+    x = data[:, :-1]
+    y = data[:, 1:]
+    return x, y
