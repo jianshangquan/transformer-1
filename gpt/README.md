@@ -17,10 +17,10 @@ This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT qua
 ## Setup data
 
 ```bash
-python sample-dataset/generate_chat.py
+python gpt/sample-dataset/generate_chat.py
 ```
 
-Writes `sample-dataset/chat-train.txt` (tiny scripted dialogues).
+Writes `gpt/sample-dataset/chat-train.txt` (tiny scripted dialogues).
 
 ## Train
 

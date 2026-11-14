@@ -28,7 +28,7 @@ This package (`gpt/`) drops the encoder and cross-attention. It keeps only a **s
 
 ## 1. The data: scripted chat lines
 
-Training text comes from `sample-dataset/chat-train.txt` (built by `sample-dataset/generate_chat.py`).
+Training text comes from `gpt/sample-dataset/chat-train.txt` (built by `gpt/sample-dataset/generate_chat.py`).
 
 One line looks like:
 
@@ -269,10 +269,10 @@ That is the entire chat system.
 ## 10. End-to-end map (files ↔ stages)
 
 ```text
-sample-dataset/generate_chat.py
+gpt/sample-dataset/generate_chat.py
         │
         ▼
-sample-dataset/chat-train.txt
+gpt/sample-dataset/chat-train.txt
         │
         ▼
 gpt/dataset.py     tokenize, BOS/EOS/pad, shift x/y

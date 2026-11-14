@@ -2,7 +2,7 @@ PYTHON ?= .venv/bin/python
 export PYTHONPATH := transformer$(if $(PYTHONPATH),:$(PYTHONPATH),)
 
 TEXT   ?= fast big bird song want
-MSG    ?= hello
+MSG    ?= 你是谁？
 
 .PHONY: train predict gpt-data gpt-train chat chat-i
 
@@ -15,7 +15,7 @@ predict:
 
 # Mini GPT (decoder-only chat demo)
 gpt-data:
-	$(PYTHON) sample-dataset/generate_chat.py
+	$(PYTHON) gpt/sample-dataset/generate_chat.py
 
 gpt-train: gpt-data
 	$(PYTHON) -m gpt

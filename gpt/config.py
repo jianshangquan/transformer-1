@@ -7,7 +7,7 @@ BOS_IDX = 1
 EOS_IDX = 2
 UNK_IDX = 3
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "sample-dataset"
+DATA_DIR = Path(__file__).resolve().parent / "sample-dataset"
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output" / "gpt"
 TRAIN_FILE = DATA_DIR / "chat-train.txt"
 MAX_LEN = 32

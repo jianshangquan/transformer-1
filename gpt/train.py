@@ -1,4 +1,4 @@
-"""Train the mini GPT on sample-dataset/chat-train.txt."""
+"""Train the mini GPT on gpt/sample-dataset/chat-train.txt."""
 
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ def noam_lambda(d_model: int, warmup: int):
 def train() -> None:
     if not TRAIN_FILE.exists():
         raise SystemExit(
-            f"Missing {TRAIN_FILE}. Run: python sample-dataset/generate_chat.py"
+            f"Missing {TRAIN_FILE}. Run: python gpt/sample-dataset/generate_chat.py"
         )
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

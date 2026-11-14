@@ -82,7 +82,7 @@ See [`gpt/README.md`](gpt/README.md) and [`gpt/EXPLAIN.md`](gpt/EXPLAIN.md).
 | [`transformer/sample-dataset/`](transformer/sample-dataset/) | Copy TSV pairs |
 | [`transformer/output/`](transformer/output/) | Copy-task checkpoint |
 | [`gpt/`](gpt/) | Mini GPT train/chat |
-| [`sample-dataset/`](sample-dataset/) | Chat corpus generator |
+| [`gpt/sample-dataset/`](gpt/sample-dataset/) | Chat corpus generator |
 | [`output/gpt/`](output/gpt/) | Mini GPT checkpoint |
 
 ## Paper mapping
