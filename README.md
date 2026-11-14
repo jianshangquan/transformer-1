@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ```bash
 make train
-# or: PYTHONPATH=transformer .venv/bin/python -m training
+# or: PYTHONPATH=transformer/src:gpt/src .venv/bin/python -m training
 ```
 
 Trains on `transformer/sample-dataset/train.tsv` and evaluates on `transformer/sample-dataset/test.tsv`. Expect test token accuracy near 100% after ~150 epochs on CPU (~1–2 min).
@@ -33,7 +33,7 @@ Writes checkpoints to [`transformer/output/`](transformer/output/):
 ```bash
 make predict
 make predict TEXT="cat dog blue to he"
-# or: PYTHONPATH=transformer .venv/bin/python -m training.predict "fast big bird song want"
+# or: PYTHONPATH=transformer/src:gpt/src .venv/bin/python -m training.predict "fast big bird song want"
 ```
 
 Example output:
@@ -43,7 +43,7 @@ src:  fast big bird song want
 pred: fast big bird song want
 ```
 
-Or in Python (from repo root, with `PYTHONPATH=transformer`):
+Or in Python (from repo root, with `PYTHONPATH=transformer/src:gpt/src`):
 
 ```python
 from training.predict import predict
@@ -65,7 +65,7 @@ python transformer/sample-dataset/generate.py
 Decoder-only next-token model. **Toy** — not real ChatGPT quality.
 
 ```bash
-make gpt-train          # build chat data + train → output/gpt/
+make gpt-train          # build chat data + train → gpt/output/
 make chat MSG="hello"   # one-shot
 make chat-i             # interactive
 ```
@@ -77,22 +77,23 @@ See [`gpt/README.md`](gpt/README.md) and [`gpt/EXPLAIN.md`](gpt/EXPLAIN.md).
 | Path | Description |
 |------|-------------|
 | [`transformer/`](transformer/) | Paper encoder–decoder demo — see [`transformer/README.md`](transformer/README.md) |
-| [`transformer/model/`](transformer/model/) | Architecture blocks |
-| [`transformer/training/`](transformer/training/) | Copy-task train/predict |
+| [`transformer/src/model/`](transformer/src/model/) | Architecture blocks |
+| [`transformer/src/training/`](transformer/src/training/) | Copy-task train/predict |
 | [`transformer/sample-dataset/`](transformer/sample-dataset/) | Copy TSV pairs |
 | [`transformer/output/`](transformer/output/) | Copy-task checkpoint |
-| [`gpt/`](gpt/) | Mini GPT train/chat |
+| [`gpt/`](gpt/) | Mini GPT package root |
+| [`gpt/src/gpt/`](gpt/src/gpt/) | Mini GPT Python code |
 | [`gpt/sample-dataset/`](gpt/sample-dataset/) | Chat corpus generator |
-| [`output/gpt/`](output/gpt/) | Mini GPT checkpoint |
+| [`gpt/output/`](gpt/output/) | Mini GPT checkpoint |
 
 ## Paper mapping
 
 | Paper | This repo |
 |-------|-----------|
-| §3.2 Scaled / multi-head attention | `transformer/model/attention.py` |
-| §3.3 Position-wise FFN | `transformer/model/layers.py` |
-| §3.4 Embeddings (+ weight tying) | `transformer/model/embeddings.py`, `make_model` |
-| §3.5 Positional encoding | `transformer/model/embeddings.py` |
-| §5.3 Noam LR schedule | `transformer/training/loss.py` |
-| §5.4 Label smoothing | `transformer/training/loss.py` |
+| §3.2 Scaled / multi-head attention | `transformer/src/model/attention.py` |
+| §3.3 Position-wise FFN | `transformer/src/model/layers.py` |
+| §3.4 Embeddings (+ weight tying) | `transformer/src/model/embeddings.py`, `make_model` |
+| §3.5 Positional encoding | `transformer/src/model/embeddings.py` |
+| §5.3 Noam LR schedule | `transformer/src/training/loss.py` |
+| §5.4 Label smoothing | `transformer/src/training/loss.py` |
 | Table 3 base hyperparameters | `make_model(...)` defaults |

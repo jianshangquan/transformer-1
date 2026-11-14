@@ -27,5 +27,5 @@ print(predict("cat dog blue to he"))
 model, vocab, config = load_checkpoint("transformer/output")
 ```
 
-Run from the **repo root** with `PYTHONPATH=transformer` (or use `make predict`).
+Run from the **repo root** with `PYTHONPATH=transformer/src:gpt/src` (or use `make predict`).
 

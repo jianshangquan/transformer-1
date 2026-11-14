@@ -1,6 +1,6 @@
 # Training
 
-Copy-task training and evaluation over [`sample-dataset/`](../sample-dataset/).
+Copy-task training and evaluation over [`sample-dataset/`](../../sample-dataset/).
 
 ## Run
 
@@ -10,14 +10,14 @@ From the **repo root**:
 
 ```bash
 make train
-# or: PYTHONPATH=transformer .venv/bin/python -m training
+# or: PYTHONPATH=transformer/src:gpt/src .venv/bin/python -m training
 ```
 
 ## Use after training
 
 ```bash
 make predict TEXT="fast big bird song want"
-# or: PYTHONPATH=transformer .venv/bin/python -m training.predict "fast big bird song want"
+# or: PYTHONPATH=transformer/src:gpt/src .venv/bin/python -m training.predict "fast big bird song want"
 ```
 
 ```python
@@ -26,7 +26,7 @@ from training.predict import predict
 print(predict("cat dog blue to he"))
 ```
 
-Input should be space-separated words from the train vocab (see `../output/vocab.json`). The demo uses 5 content tokens.
+Input should be space-separated words from the train vocab (see `../../output/vocab.json`). The demo uses 5 content tokens.
 
 ## Layout
 
@@ -38,7 +38,7 @@ Input should be space-separated words from the train vocab (see `../output/vocab
 | [`loss.py`](loss.py) | Label smoothing (§5.4) and Noam LR schedule (§5.3) |
 | [`decode.py`](decode.py) | Greedy decode and test-set token accuracy |
 | [`loop.py`](loop.py) | Full train → evaluate → save loop |
-| [`checkpoint.py`](checkpoint.py) | Save/load `../output/model.pt`, vocab, config |
+| [`checkpoint.py`](checkpoint.py) | Save/load `../../output/model.pt`, vocab, config |
 | [`__main__.py`](__main__.py) | Entry point (`python -m training`) |
 | [`__init__.py`](__init__.py) | Exports `train`, `evaluate`, `load_checkpoint`, … |
 
@@ -95,7 +95,7 @@ After training, [`decode.py`](decode.py) greedy-decodes the full test set and re
 
 ## Output
 
-On success, artifacts are written to [`../output/`](../output/):
+On success, artifacts are written to [`../../output/`](../../output/):
 
 | File | Contents |
 |------|----------|

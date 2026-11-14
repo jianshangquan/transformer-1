@@ -7,8 +7,10 @@ BOS_IDX = 1
 EOS_IDX = 2
 UNK_IDX = 3
 
-DATA_DIR = Path(__file__).resolve().parent / "sample-dataset"
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output" / "gpt"
+# gpt/src/gpt/config.py → package root is gpt/
+_GPT_ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = _GPT_ROOT / "sample-dataset"
+OUTPUT_DIR = _GPT_ROOT / "output"
 TRAIN_FILE = DATA_DIR / "chat-train.txt"
 MAX_LEN = 32
 BATCH_SIZE = 32

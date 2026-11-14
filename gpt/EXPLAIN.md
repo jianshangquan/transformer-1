@@ -8,7 +8,7 @@ It is ChatGPT-**style** (decoder-only next-token LM). It is **not** ChatGPT-scal
 
 ## 0. Big picture: what changed from the paper demo?
 
-Your earlier demo (`transformer/model/` + `transformer/training/`) is the **encoder–decoder** Transformer from *Attention Is All You Need*, trained to **copy** a source sentence to a target sentence.
+Your earlier demo (`transformer/src/model/` + `transformer/src/training/`) is the **encoder–decoder** Transformer from *Attention Is All You Need*, trained to **copy** a source sentence to a target sentence.
 
 This package (`gpt/`) drops the encoder and cross-attention. It keeps only a **stack of causal decoder blocks** and trains them to predict the **next word**. That is the GPT / ChatGPT family architecture.
 
@@ -44,7 +44,7 @@ At train time we wrap each line as:
 <bos> user : hello bot : hi there <eos>
 ```
 
-Special IDs (from `gpt/config.py`):
+Special IDs (from `gpt/src/gpt/config.py`):
 
 | Token | Index | Role |
 |-------|------:|------|
@@ -53,7 +53,7 @@ Special IDs (from `gpt/config.py`):
 | `<eos>` | 2 | End of sequence |
 | `<unk>` | 3 | Unknown word |
 
-Everything else is a closed **word vocabulary** built from the chat file (`gpt/dataset.py` → `build_vocab`).
+Everything else is a closed **word vocabulary** built from the chat file (`gpt/src/gpt/dataset.py` → `build_vocab`).
 
 ---
 
@@ -77,7 +77,7 @@ That integer tensor is what the network actually consumes.
 
 Language modeling here is: **at every position, predict the next token**.
 
-`collate()` in `gpt/dataset.py` shifts the sequence:
+`collate()` in `gpt/src/gpt/dataset.py` shifts the sequence:
 
 - input `x` = tokens without the last
 - target `y` = tokens without the first
@@ -100,7 +100,7 @@ then roughly:
 | … | … | … |
 | last | `… hi there` | `<eos>` |
 
-Loss is **cross-entropy** between predicted distribution and the true next id (`gpt/train.py`), ignoring `<pad>`.
+Loss is **cross-entropy** between predicted distribution and the true next id (`gpt/src/gpt/train.py`), ignoring `<pad>`.
 
 After many epochs, the network learns patterns like:
 
@@ -112,7 +112,7 @@ That is all “chat” is, at train time.
 
 ## 4. Step: embeddings + positions
 
-In `GPT.forward` (`gpt/model.py`):
+In `GPT.forward` (`gpt/src/gpt/model.py`):
 
 1. **Token embedding** — each id → vector of size `d_model=128`
 2. **Positional encoding** — add sine/cosine position vectors so order matters
@@ -126,7 +126,7 @@ Without positions, `"hi there"` and `"there hi"` would look the same to self-att
 
 Self-attention normally lets every position look at every other position. For next-token LM that would leak the answer (attend to the future word you are supposed to predict).
 
-So we apply a **lower-triangular causal mask** from `transformer/model/masks.py` → `subsequent_mask`:
+So we apply a **lower-triangular causal mask** from `transformer/src/model/masks.py` → `subsequent_mask`:
 
 ```python
 mask = subsequent_mask(tokens.size(1), device=tokens.device)
@@ -145,7 +145,7 @@ Position `i` may only use positions `0 … i`. That forces left-to-right predict
 
 ![Forward pass](assets/04-forward-pass.svg)
 
-Code path in `gpt/model.py`:
+Code path in `gpt/src/gpt/model.py`:
 
 ```text
 tokens
@@ -188,7 +188,7 @@ Real GPT-class models use far larger `N`, `d_model`, data, and compute.
 
 ![Attention steps](assets/06-attention-step.svg)
 
-For each head (`model/attention.py`):
+For each head (`transformer/src/model/attention.py`):
 
 1. Project inputs to **Q**, **K**, **V**
 2. `scores = (Q Kᵀ) / √d_k`
@@ -204,7 +204,7 @@ Intuition: heads can specialize (e.g. one tracks `user`/`bot` markers, another n
 
 ## 8. Step: training loop
 
-`python -m gpt` / `make gpt-train` runs `gpt/train.py`:
+`python -m gpt` / `make gpt-train` runs `gpt/src/gpt/train.py`:
 
 1. Load `chat-train.txt`, build vocab, pad sequences
 2. Create `GPT(...)` on CPU/CUDA
@@ -213,7 +213,7 @@ Intuition: heads can specialize (e.g. one tracks `user`/`bot` markers, another n
    - `logits = model(x)`
    - `loss = cross_entropy(logits, y, ignore_index=PAD)`
    - `backward` → `optimizer.step` → `scheduler.step`
-5. Save to `output/gpt/`:
+5. Save to `gpt/output/`:
    - `model.pt`
    - `vocab.json`
    - `config.json`
@@ -224,7 +224,7 @@ Nothing magical: gradient descent pushes next-token predictions toward the dialo
 
 ## 9. Step: chat / generation (how replies appear)
 
-At inference (`gpt/chat.py` + `GPT.generate`):
+At inference (`gpt/src/gpt/chat.py` + `GPT.generate`):
 
 ![Chat generation](assets/05-chat-generate.svg)
 
@@ -275,28 +275,28 @@ gpt/sample-dataset/generate_chat.py
 gpt/sample-dataset/chat-train.txt
         │
         ▼
-gpt/dataset.py     tokenize, BOS/EOS/pad, shift x/y
+gpt/src/gpt/dataset.py     tokenize, BOS/EOS/pad, shift x/y
         │
         ▼
-gpt/train.py       next-token CE loss, Noam LR
+gpt/src/gpt/train.py       next-token CE loss, Noam LR
         │
         ▼
-output/gpt/model.pt (+ vocab.json, config.json)
+gpt/output/model.pt (+ vocab.json, config.json)
         │
         ▼
-gpt/chat.py        wrap user text → generate() → print reply
+gpt/src/gpt/chat.py        wrap user text → generate() → print reply
 ```
 
 Shared building blocks reused from the paper package:
 
 | Piece | File |
 |-------|------|
-| Attention | `transformer/model/attention.py` |
-| Causal mask | `transformer/model/masks.py` |
-| Embeddings / PE | `transformer/model/embeddings.py` |
-| FFN + residual/LN | `transformer/model/layers.py` |
+| Attention | `transformer/src/model/attention.py` |
+| Causal mask | `transformer/src/model/masks.py` |
+| Embeddings / PE | `transformer/src/model/embeddings.py` |
+| FFN + residual/LN | `transformer/src/model/layers.py` |
 
-Only the **wiring** in `gpt/model.py` is GPT-specific.
+Only the **wiring** in `gpt/src/gpt/model.py` is GPT-specific.
 
 ---
 

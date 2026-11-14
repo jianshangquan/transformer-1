@@ -1,4 +1,4 @@
-"""Save / load mini GPT checkpoints under output/gpt/."""
+"""Save / load mini GPT checkpoints under gpt/output/."""
 
 from __future__ import annotations
 

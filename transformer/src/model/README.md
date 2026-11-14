@@ -6,7 +6,7 @@ Tensors are **batch-first**: `(batch, seq, d_model)`.
 
 ## Quick start
 
-From the repo root with `PYTHONPATH=transformer` (or via `make train` / `make predict`):
+From the repo root with `PYTHONPATH=transformer/src:gpt/src` (or via `make train` / `make predict`):
 
 ```python
 from model import make_model, make_src_mask, make_tgt_mask

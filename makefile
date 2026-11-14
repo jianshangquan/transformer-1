@@ -1,5 +1,5 @@
 PYTHON ?= .venv/bin/python
-export PYTHONPATH := transformer$(if $(PYTHONPATH),:$(PYTHONPATH),)
+export PYTHONPATH := gpt/src:transformer/src$(if $(PYTHONPATH),:$(PYTHONPATH),)
 
 TEXT   ?= fast big bird song want
 MSG    ?= 你是谁？

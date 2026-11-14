@@ -8,8 +8,10 @@ BOS_IDX = 1
 UNK_IDX = 2
 
 # Data (content length 5 + leading BOS => MAX_LEN 6)
-DATA_DIR = Path(__file__).resolve().parent.parent / "sample-dataset"
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output"
+# transformer/src/training/config.py → transformer/ is parents[2]
+_TRANSFORMER_ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = _TRANSFORMER_ROOT / "sample-dataset"
+OUTPUT_DIR = _TRANSFORMER_ROOT / "output"
 MAX_LEN = 6
 BATCH_SIZE = 32
 EPOCHS = 150
