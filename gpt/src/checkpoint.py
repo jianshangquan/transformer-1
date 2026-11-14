@@ -1,12 +1,17 @@
 """Save / load mini GPT checkpoints under gpt/output/.
 
-မြန်မာရှင်းလင်းချက်
+မြန်မာ — အသေးစိတ်
 -----------------
-သင်ပြီးသား မော်ဒယ်ကို သိမ်း / ပြန်ဖွင့်သည်။
-သိမ်းသည့် ဖိုင်များ:
-  - model.pt     → အလေးချိန်များ
-  - vocab.json   → စကားလုံး ↔ id
-  - config.json  → မော်ဒယ် အရွယ်အစား သတ်မှတ်ချက်
+သင်ပြီးလျှင် မော်ဒယ်ကို ဖိုင်သို့ ရေး၊ chat ချိန်တွင် ပြန်ဖွင့်သည်။
+
+သိမ်းသည့် ဖိုင် ၃ ခု (OUTPUT_DIR = gpt/output/):
+  model.pt     — အလေးချိန်များ (state_dict)
+  vocab.json   — စကားလုံး → id (chat encode/decode အတွက် မဖြစ်မနေ)
+  config.json  — N, d_model, d_ff, h, dropout, vocab_size, …
+
+ဘာကြောင့် ခွဲသိမ်းသလဲ
+  - model.pt တစ်ခုတည်းဖြင့် vocab မသိရ → စာသား ပြန်မဖော်နိုင်
+  - config မရှိရင် မော်ဒယ် အရွယ် မှားတည်ဆောက်နိုင်
 """
 
 from __future__ import annotations
@@ -27,7 +32,10 @@ def save_checkpoint(
     vocab: Vocab,
     loss: float,
 ) -> Path:
-    """မော်ဒယ် + vocab + config ကို gpt/output/ ထဲ ရေးသည်။"""
+    """မော်ဒယ် + vocab + config ကို gpt/output/ ထဲ ရေးသည်။
+
+    မြန်မာ: train.py အဆုံးတွင် ခေါ်သည်။ final_loss ကို config ထဲ မှတ်သည်။
+    """
     output_dir.mkdir(parents=True, exist_ok=True)
     ckpt = output_dir / "model.pt"
     torch.save(model.state_dict(), ckpt)
@@ -52,15 +60,22 @@ def load_checkpoint(
     output_dir: str | Path,
     device: torch.device | None = None,
 ) -> tuple[GPT, Vocab, dict]:
-    """သိမ်းထားသော checkpoint မှ မော်ဒယ် ပြန်တည်ဆောက်သည် (chat အတွက်)။"""
+    """checkpoint မှ မော်ဒယ် ပြန်တည်ဆောက် (chat အတွက်)။
+
+    မြန်မာ အဆင့်များ
+    --------------
+    1) config.json / vocab.json ဖတ်
+    2) GPT(...) ဖန်တီး — max_len ကို အနည်းဆုံး ၂၅၆ ထား (ထုတ်လုပ် ပိုရှည်နိုင်)
+    3) model.pt အလေးချိန် တင်
+    4) pe.pe ပုံစံ မတူရင် ကျော် (sinusoidal PE ပြန်တွက်နိုင်)
+    5) eval() — dropout ပိတ်၊ ခန့်မှန်းမှု တည်ငြိမ်
+    """
     output_dir = Path(output_dir)
     if device is None:
         device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     config = json.loads((output_dir / "config.json").read_text(encoding="utf-8"))
     word_to_idx = json.loads((output_dir / "vocab.json").read_text(encoding="utf-8"))
     vocab = Vocab(word_to_idx)
-    # ထုတ်လုပ်ချိန်မှာ train max_len ထက် ပိုရှည်နိုင် — PE buffer ပိုကြီးခွင့်ပြု
-    # sinusoidal PE ဖြစ်၍ ပုံစံ မတူရင် pe.pe ကို ကျော်နိုင်သည်
     max_len = max(int(config["max_len"]), 256)
     model = GPT(
         config["vocab_size"],

@@ -10,7 +10,7 @@ This is a **toy**. Same *kind* of model as GPT (causal decoder), not ChatGPT qua
 
 | Path | Role |
 |------|------|
-| [`src/`](src/) | Code (`gpt_model`, `train`, `chat`, …) |
+| [`src/`](src/) | Code (`gpt_model`, `train`, `chat`, …) — မြန်မာအသေးစိတ်: [`src/README.mm.md`](src/README.mm.md) |
 | [`sample-dataset/`](sample-dataset/) | Chat corpus + `generate_chat.py` |
 | [`output/`](output/) | Saved checkpoint |
 | [`explain/`](explain/) | Walkthrough docs + diagrams |

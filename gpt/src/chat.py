@@ -1,11 +1,19 @@
 """Interactive mini-GPT chat (decoder-only next-token generation).
 
-မြန်မာရှင်းလင်းချက်
+မြန်မာ — အသေးစိတ်
 -----------------
 သင်ပြီးသား မော်ဒယ်ဖြင့် စကားပြောသည်။
-အသုံးပြုသူ စာသားကို လေ့ကျင့်ပုံစံအတိုင်း
-  "user : ... bot :"
-ဟု ထုပ်ပြီး မော်ဒယ်က bot ဘက်ကို ဆက်ရေးသည်။
+
+အရေးကြီး အတွေး:
+  မော်ဒယ်သည် "chat UI" မသိ — လေ့ကျင့်ခဲ့သော ပုံစံစာသားကို ဆက်ရေးသည်။
+  ထို့ကြောင့် အသုံးပြုသူ စာကို ဤပုံစံ ထုပ်ရသည်:
+
+      <bos> user : hello bot :
+
+  ပြီးမှ generate() က "hi there <eos>" စသည်ဖြင့် ဆက်ထုတ်သည်။
+
+စီးဆင်းမှု:
+  စာသား → encode_prompt → load_checkpoint → generate → decode အသစ် tokens
 """
 
 from __future__ import annotations
@@ -20,8 +28,10 @@ from dataset import Vocab
 
 
 def encode_prompt(text: str, vocab: Vocab, device: torch.device) -> torch.Tensor:
-    """အသုံးပြုသူ စာသားကို လေ့ကျင့်ပုံစံ prompt id များအဖြစ် ပြောင်းသည်။"""
-    # လေ့ကျင့်ဒေတာနှင့် တူအောင်: "user : ... bot :"
+    """အသုံးပြုသူ စာသား → လေ့ကျင့်ပုံစံ prompt ids။
+
+    မြန်မာ: "hello" → ["user", ":", "hello", "bot", ":"] + ရှေ့တွင် BOS
+    """
     tokens = f"user : {text.strip()} bot :".split()
     ids = [BOS_IDX] + vocab.encode(tokens)
     return torch.tensor([ids], dtype=torch.long, device=device)
@@ -29,12 +39,20 @@ def encode_prompt(text: str, vocab: Vocab, device: torch.device) -> torch.Tensor
 
 @torch.no_grad()
 def reply(text: str, output_dir: str | None = None, max_new_tokens: int = MAX_NEW_TOKENS) -> str:
-    """စာတစ်ကြောင်းပေး → bot ၏ အဖြေ စာသား ပြန်ပေးသည်။"""
+    """စာတစ်ကြောင်း → bot အဖြေ စာသား။
+
+    မြန်မာ အဆင့်များ
+    --------------
+    1) checkpoint ဖွင့် (model.eval — dropout ပိတ်)
+    2) prompt encode
+    3) generate — တစ်လုံးချင်း နမူနာ၊ <eos> ရရင် ရပ်
+    4) prompt အရှည် ကျော်သော id များသာ decode
+    5) "user" ထပ်ပေါ်ရင် ဖြတ် (multi-turn အမှိုက် ကာကွယ်)
+    """
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model, vocab, _ = load_checkpoint(output_dir or OUTPUT_DIR, device=device)
     prompt = encode_prompt(text, vocab, device)
     out = model.generate(prompt, max_new_tokens=max_new_tokens, eos_idx=EOS_IDX)
-    # prompt အပြီးမှ ဖန်တီးထားသော token များသာ ယူ
     new_ids = out[0, prompt.size(1) :].tolist()
     words = vocab.decode(new_ids, skip_special=True)
     if "user" in words:
@@ -43,7 +61,13 @@ def reply(text: str, output_dir: str | None = None, max_new_tokens: int = MAX_NE
 
 
 def main() -> None:
-    """တစ်ကြိမ်တည်း မေးခွန်း သို့မဟုတ် interactive စကားပြော မုဒ်။"""
+    """တစ်ကြိမ်တည်း မေးခွန်း သို့မဟုတ် interactive မုဒ်။
+
+    မြန်မာ
+    -----
+    make chat MSG="hello"  → message ပါရင် တစ်ခါထုတ်
+    make chat-i            → message မပါ → loop ဖြင့် စကားပြော
+    """
     parser = argparse.ArgumentParser(description="Chat with the mini GPT")
     parser.add_argument("--output-dir", default=str(OUTPUT_DIR))
     parser.add_argument(

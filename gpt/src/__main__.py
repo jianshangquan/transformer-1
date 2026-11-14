@@ -1,4 +1,8 @@
-"""python -m train is preferred; this supports: python -m (from gpt/src as cwd)."""
+"""အရန် entry point။
+
+မြန်မာ: ပုံမှန်အားဖြင့် `python -m train` သုံးပါ။
+ဤဖိုင်သည် cwd / အထူး run ပုံစံများအတွက် train() ခေါ်သည်။
+"""
 
 from train import train
 
