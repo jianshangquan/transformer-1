@@ -28,7 +28,7 @@ _GPT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = _GPT_ROOT / "sample-dataset"  # စကားပြောလေ့ကျင့်ဒေတာ ဖိုလ်ဒါ
 OUTPUT_DIR = _GPT_ROOT / "output"  # သင်ပြီးသား မော်ဒယ် သိမ်းရာ
 TRAIN_FILE = DATA_DIR / "chat-train.txt"  # လေ့ကျင့်စာသား ဖိုင်
-MAX_LEN = 32  # တစ်ကြိမ်လျှင် အများဆုံး token အရေအတွက်
+MAX_LEN = 48  # တစ်ကြိမ်လျှင် အများဆုံး token (Chinese chars need more room)
 
 # Batch vs Epoch
 # --------------
@@ -42,7 +42,7 @@ MAX_LEN = 32  # တစ်ကြိမ်လျှင် အများဆုံ
 BATCH_SIZE = 32
 
 # Epoch — ဒေတာအစုတစ်ခုလုံးကို တစ်ခါ ပြည့်အောင် ဖြတ်သန်းသင်ခြင်း
-EPOCHS = 80
+EPOCHS = 5
 WARMUP = 200  # Noam LR အစပိုင်း တဖြည်းဖြည်း တက်သည့် အဆင့်
 
 D_MODEL = 128  # token တစ်ခုချင်းစီ၏ vector အရွယ်
@@ -60,5 +60,5 @@ H = 4  # Multi-head attention ၏ head အရေအတွက်
 DROPOUT = 0.1
 
 
-LOG_EVERY = 50  # loss ကို ပြသည့် အကြိမ်ခြား
+LOG_EVERY = 10  # loss ကို ပြသည့် အကြိမ်ခြား
 MAX_NEW_TOKENS = 20  # စကားပြောချိန် ဖန်တီးမည့် စကားလုံး အများဆုံး

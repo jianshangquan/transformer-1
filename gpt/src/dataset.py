@@ -15,11 +15,61 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import torch
 
 from config import BOS_IDX, EOS_IDX, PAD_IDX, UNK_IDX
+
+# Latin words stay whole.
+# Chinese: one CJK character per token.
+# Burmese: contiguous Myanmar-script run = one token (keeps stacked vowels intact).
+_TOKEN_RE = re.compile(
+    r"[\u1000-\u109F\uAA60-\uAA7F\uA9E0-\uA9FF]+"
+    r"|[\u4e00-\u9fff]"
+    r"|[A-Za-z0-9_]+"
+    r"|[^\s\u1000-\u109F\uAA60-\uAA7F\uA9E0-\uA9FF\u4e00-\u9fffA-Za-z0-9_]"
+)
+
+
+def is_cjk(ch: str) -> bool:
+    return bool(ch) and "\u4e00" <= ch <= "\u9fff"
+
+
+def is_myanmar(ch: str) -> bool:
+    if not ch:
+        return False
+    o = ord(ch)
+    return (
+        0x1000 <= o <= 0x109F
+        or 0xAA60 <= o <= 0xAA7F
+        or 0xA9E0 <= o <= 0xA9FF
+    )
+
+
+def tokenize(text: str) -> list[str]:
+    """Split text for English, Chinese characters, and Burmese words.
+
+    English: word pieces (hello, cpu)
+    Chinese: one character per token (你, 好)
+    Burmese: one Myanmar-script word run per token (မင်္ဂလာပါ)
+    """
+    return _TOKEN_RE.findall(text)
+
+
+def detokenize(tokens: list[str]) -> str:
+    """Join tokens; no space between consecutive Chinese characters."""
+    if not tokens:
+        return ""
+    out = tokens[0]
+    for t in tokens[1:]:
+        # Chinese chars glue; Burmese words keep a space (modern orthography).
+        if is_cjk(out[-1]) and is_cjk(t[0]):
+            out += t
+        else:
+            out += " " + t
+    return out
 
 
 class Vocab:
@@ -54,7 +104,7 @@ def build_vocab(lines: list[str]) -> Vocab:
 
     မြန်မာ: အရင် special ၄ ခု ပုံသေ id၊ ပြီးမှ ကျန်စကားလုံးများကို စဉ်လိုက် ထည့်။
     """
-    words = sorted({w for line in lines for w in line.split()})
+    words = sorted({w for line in lines for w in tokenize(line)})
     word_to_idx = {
         "<pad>": PAD_IDX,
         "<bos>": BOS_IDX,
@@ -87,7 +137,7 @@ class ChatLMDataset:
         self.max_len = max_len
         self.examples: list[list[int]] = []
         for line in lines:
-            ids = [BOS_IDX] + vocab.encode(line.split()) + [EOS_IDX]
+            ids = [BOS_IDX] + vocab.encode(tokenize(line)) + [EOS_IDX]
             ids = ids[:max_len]
             if len(ids) < 3:
                 continue

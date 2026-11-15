@@ -56,6 +56,50 @@ def save_checkpoint(
     return ckpt
 
 
+def try_resume_weights(
+    output_dir: Path,
+    model: GPT,
+    vocab_size: int,
+    device: torch.device,
+) -> tuple[bool, str]:
+    """Load existing model.pt into `model` when architecture/vocab match.
+
+    Returns (resumed, message). If vocab grew or config differs, skips resume
+    so training starts fresh instead of crashing on shape mismatch.
+    """
+    ckpt = output_dir / "model.pt"
+    config_path = output_dir / "config.json"
+    if not ckpt.exists():
+        return False, "no checkpoint (training from scratch)"
+    if not config_path.exists():
+        return False, "model.pt found but config.json missing (training from scratch)"
+
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    expected = {
+        "vocab_size": vocab_size,
+        "N": N,
+        "d_model": D_MODEL,
+        "d_ff": D_FF,
+        "h": H,
+    }
+    for key, want in expected.items():
+        got = config.get(key)
+        if got != want:
+            return (
+                False,
+                f"checkpoint {key}={got} != current {want} (training from scratch)",
+            )
+
+    state = torch.load(ckpt, map_location=device, weights_only=True)
+    if "pe.pe" in state and state["pe.pe"].shape != model.pe.pe.shape:
+        del state["pe.pe"]
+    model.load_state_dict(state, strict=False)
+    model.to(device)
+    prev_loss = config.get("final_loss")
+    loss_note = f", previous loss={prev_loss:.4f}" if isinstance(prev_loss, (int, float)) else ""
+    return True, f"resumed weights from {ckpt.name}{loss_note}"
+
+
 def load_checkpoint(
     output_dir: str | Path,
     device: torch.device | None = None,

@@ -2,3 +2,6 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Generated corpus (too large for GitHub; run: make gpt-data)
+gpt/sample-dataset/chat-train.txt

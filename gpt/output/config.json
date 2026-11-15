@@ -1,10 +1,10 @@
 {
-  "vocab_size": 229,
+  "vocab_size": 1768,
   "max_len": 32,
   "N": 4,
   "d_model": 128,
   "d_ff": 512,
   "h": 4,
   "dropout": 0.1,
-  "final_loss": 0.3281736373901367
+  "final_loss": 0.5129110813140869
 }

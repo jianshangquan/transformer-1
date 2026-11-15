@@ -24,15 +24,16 @@ import torch
 
 from checkpoint import load_checkpoint
 from config import BOS_IDX, EOS_IDX, MAX_NEW_TOKENS, OUTPUT_DIR
-from dataset import Vocab
+from dataset import Vocab, detokenize, tokenize
 
 
 def encode_prompt(text: str, vocab: Vocab, device: torch.device) -> torch.Tensor:
     """အသုံးပြုသူ စာသား → လေ့ကျင့်ပုံစံ prompt ids။
 
     မြန်မာ: "hello" → ["user", ":", "hello", "bot", ":"] + ရှေ့တွင် BOS
+    Chinese: "你好" → ["user", ":", "你", "好", "bot", ":"]
     """
-    tokens = f"user : {text.strip()} bot :".split()
+    tokens = tokenize(f"user : {text.strip()} bot :")
     ids = [BOS_IDX] + vocab.encode(tokens)
     return torch.tensor([ids], dtype=torch.long, device=device)
 
@@ -57,7 +58,7 @@ def reply(text: str, output_dir: str | None = None, max_new_tokens: int = MAX_NE
     words = vocab.decode(new_ids, skip_special=True)
     if "user" in words:
         words = words[: words.index("user")]
-    return " ".join(words).strip() or "(no reply)"
+    return detokenize(words).strip() or "(no reply)"
 
 
 def main() -> None:
@@ -94,7 +95,7 @@ def main() -> None:
         return
 
     print("Mini GPT chat (type 'quit' to exit)")
-    print("Tip: use simple words from training, e.g. hello / how are you / what is a cat")
+    print("Tip: english / chinese / burmese, e.g. hello / 你好 / မင်္ဂလာပါ")
     while True:
         try:
             text = input("you: ").strip()
